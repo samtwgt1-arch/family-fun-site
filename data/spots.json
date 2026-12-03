@@ -64,11 +64,11 @@
    "pixnet",
    "lodging"
   ],
-  "collected_at": "2026-12-03",
+  "collected_at": "2026-12-04T02:36+08:00",
   "extra": "親子房空間寬敞；兒童溫泉戲水池；鄰近日月潭纜車與自行車道",
-  "published_at": "",
+  "published_at": "2025-11-12T08:00+08:00",
   "first_seen_at": "2026-12-03T00:00+08:00",
-  "last_updated_at": "2026-12-03T00:00+08:00",
+  "last_updated_at": "2026-12-04T02:36+08:00",
   "source_list": [
    "https://parenting.com.tw/article/6001470"
   ],
@@ -102,7 +102,7 @@
   ],
   "collected_at": "2026-12-03",
   "extra": "伊莉莎白行政套房含戶外私人泳池、獨立車庫；65吋電視、KTV、蒸氣室、按摩浴缸；Mini Bar免費",
-  "published_at": "",
+  "published_at": "2026-07-19T09:50+08:00",
   "first_seen_at": "2026-12-03T00:00+08:00",
   "last_updated_at": "2026-12-03T00:00+08:00",
   "source_list": [
@@ -325,7 +325,7 @@
   ],
   "collected_at": "2026-12-03",
   "extra": "汽旅結合SPA會館；蒸氣浴烤箱按摩浴缸；公設兒童遊戲室、健身房；接駁直達逢甲夜市",
-  "published_at": "",
+  "published_at": "2025-08-01T00:59+08:00",
   "first_seen_at": "2026-12-03T00:00+08:00",
   "last_updated_at": "2026-12-03T00:00+08:00",
   "source_list": [
@@ -517,6 +517,43 @@
   "last_updated_at": "2026-12-03T00:00+08:00",
   "source_list": [
    "https://klook.com/zh-TW/hotels/detail/676271-check-inn-magi-kids-hotel"
+  ],
+  "_merged_from": 1
+ },
+ {
+  "id": "chanshuo-nuanliu-yangmingshan",
+  "name": "蟬說：暖硫（陽明山）",
+  "kind": "住宿",
+  "sub_type": "露營車營地",
+  "tags": [
+   "收費設施",
+   "台北市北投區",
+   "露營車營地",
+   "來源部落格"
+  ],
+  "price": "雙人帳一泊二食約5,400元起",
+  "location": {
+   "city": "台北市",
+   "district": "北投區",
+   "address": "陽明山國家公園境內（詳細地址官網查詢）"
+  },
+  "hours": "待彙整",
+  "phone": "待彙整",
+  "comment": "帳篷內泡白硫磺溫泉，免裝備懶人露營附暖氣",
+  "image_url": "",
+  "image_note": "",
+  "source_url": "https://vivianexplore.tw/taiwan-family-camping/",
+  "sources": [
+   "pixnet",
+   "lodging"
+  ],
+  "collected_at": "2026-12-04T02:36+08:00",
+  "published_at": "2026-08-13T07:15+08:00",
+  "extra": "免裝備懶人露營；俯雲區神殿帳有獨立衛浴（森浴區共用衛浴）；帳內電毯暖氣機；白硫磺溫泉湯屋；一泊二食自助吧；園區免費DIY與球類遊戲；3歲以下不佔床免費同住；全區嚴禁明火烤肉",
+  "first_seen_at": "2026-12-04T02:36+08:00",
+  "last_updated_at": "2026-12-04T02:36+08:00",
+  "source_list": [
+   "https://vivianexplore.tw/taiwan-family-camping/"
   ],
   "_merged_from": 1
  },
@@ -781,6 +818,42 @@
   "_merged_from": 1
  },
  {
+  "id": "shinyue-garden-chiayi",
+  "name": "新悦花園酒店",
+  "kind": "住宿",
+  "sub_type": "親子飯店",
+  "tags": [
+   "收費設施",
+   "嘉義市東區",
+   "親子飯店",
+   "來源YouTube"
+  ],
+  "price": "價格待彙整",
+  "location": {
+   "city": "嘉義市",
+   "district": "東區",
+   "address": "嘉義市東區保順路69號"
+  },
+  "hours": "入住15:00後；退房11:00前",
+  "phone": "05-2778666",
+  "comment": "旋轉木馬賽車，住像遊樂園",
+  "image_url": "https://i.ytimg.com/vi/W9gZj2W7qUU/hqdefault.jpg",
+  "image_note": "YouTube 影片縮圖（冠冠夫妻 In Your Life）",
+  "source_url": "https://www.youtube.com/watch?v=W9gZj2W7qUU",
+  "sources": [
+   "youtube"
+  ],
+  "collected_at": "2026-12-04T02:43+08:00",
+  "extra": "童夢旋轉木馬（假日限定免費）、小火車、戶外電動賽車場、室內親子遊戲室、親子沙坑｜影片發布 2026-02-28｜頻道：冠冠夫妻 In Your Life",
+  "published_at": "2026-02-28T10:00+08:00",
+  "first_seen_at": "2026-12-04T02:43+08:00",
+  "last_updated_at": "2026-12-04T02:43+08:00",
+  "source_list": [
+   "https://www.youtube.com/watch?v=W9gZj2W7qUU"
+  ],
+  "_merged_from": 1
+ },
+ {
   "id": "bongbong-block-hotel-chiayi",
   "name": "棒棒積木飯店",
   "kind": "住宿",
@@ -814,6 +887,158 @@
   "last_updated_at": "2026-12-03T00:00+08:00",
   "source_list": [
    "https://joecy2862.pixnet.net/blog/posts/842567783567290324"
+  ],
+  "_merged_from": 1
+ },
+ {
+  "id": "xianglin-weila-zhuqi",
+  "name": "香林薇拉民宿",
+  "kind": "住宿",
+  "sub_type": "主題民宿",
+  "tags": [
+   "收費設施",
+   "嘉義縣竹崎鄉",
+   "主題民宿",
+   "來源官方"
+  ],
+  "price": "雙人房平日2,000元起；薇童年溜滑梯親子四人房平日3,400元、假日4,500元",
+  "location": {
+   "city": "嘉義縣",
+   "district": "竹崎鄉",
+   "address": "竹崎村中山路6巷1號"
+  },
+  "hours": "入住15:00-21:00、退房11:00",
+  "phone": "0988-771-923",
+  "comment": "阿里山小火車門口經過，木造森林遊戲區超…",
+  "image_url": "",
+  "image_note": "",
+  "source_url": "https://www.vivilla.com.tw/",
+  "sources": [
+   "official",
+   "lodging"
+  ],
+  "collected_at": "2026-12-04T02:36+08:00",
+  "published_at": "",
+  "extra": "嘉義縣民宿75號；二館波希瓦舍（民宿120號）中山路6巷3-1號；夢幻樹屋、馬廄小馬、室內攀岩溜滑梯樂高牆；步行可達竹崎車站與竹崎親水公園；免費腳踏車；禁寵物禁烤肉；可刷國旅卡（2026國旅補助）",
+  "first_seen_at": "2026-12-04T02:36+08:00",
+  "last_updated_at": "2026-12-04T02:36+08:00",
+  "source_list": [
+   "https://www.vivilla.com.tw/"
+  ],
+  "_merged_from": 1
+ },
+ {
+  "id": "lapopo-nuannuan",
+  "name": "拉波波村",
+  "kind": "住宿",
+  "sub_type": "露營車營地",
+  "tags": [
+   "收費設施",
+   "基隆市暖暖區",
+   "露營車營地",
+   "來源部落格",
+   "來源官方"
+  ],
+  "price": "雙人豪華帳一泊三食約7,000元起",
+  "location": {
+   "city": "基隆市",
+   "district": "暖暖區",
+   "address": "東勢街221號"
+  },
+  "hours": "待彙整",
+  "phone": "待彙整",
+  "comment": "離台北30分鐘，10坪大帳附獨立衛浴一…",
+  "image_url": "",
+  "image_note": "",
+  "source_url": "https://vivianexplore.tw/taiwan-family-camping/",
+  "sources": [
+   "pixnet",
+   "official",
+   "lodging"
+  ],
+  "collected_at": "2026-12-04T02:36+08:00",
+  "published_at": "2026-08-13T07:15+08:00",
+  "extra": "豪華帳篷約10坪，變頻冷暖、獨立衛浴坐式馬桶；一泊三食含下午茶晚餐早餐；園區滑梯沙坑戲水池，免費租借射箭飛盤滾球跳跳床等；官方網站 lapopo.com.tw；山谷濕氣重建議備替換衣物",
+  "first_seen_at": "2026-12-04T02:36+08:00",
+  "last_updated_at": "2026-12-04T02:36+08:00",
+  "source_list": [
+   "https://vivianexplore.tw/taiwan-family-camping/"
+  ],
+  "_merged_from": 1
+ },
+ {
+  "id": "lighthouse-yongjingji-yilan",
+  "name": "Light House詠晶集",
+  "kind": "住宿",
+  "sub_type": "主題民宿",
+  "tags": [
+   "收費設施",
+   "宜蘭縣壯圍鄉",
+   "主題民宿",
+   "來源部落格",
+   "來源官方"
+  ],
+  "price": "平日包棟33,800元、旺日（週五/日）38,800元、假日（週六）42,800元（標準16人）",
+  "location": {
+   "city": "宜蘭縣",
+   "district": "壯圍鄉",
+   "address": "順和一路191號"
+  },
+  "hours": "入住15:00、退房11:00",
+  "phone": "Line：@lighthouse2823",
+  "comment": "2026新開幕，室內溜滑梯戲水池烤肉區…",
+  "image_url": "https://kafu.tw/wp-content/uploads/2026/02/light-house.jpg",
+  "image_note": "卡夫卡愛旅行開箱文首圖",
+  "source_url": "https://kafu.tw/light-house",
+  "sources": [
+   "pixnet",
+   "official",
+   "lodging"
+  ],
+  "collected_at": "2026-12-04T02:36+08:00",
+  "published_at": "2026-02-09T10:36+08:00",
+  "extra": "2026新開幕包棟民宿；四間四人房標準16人最多18人；半露天戲水池自來水；75吋電視附Switch、卡拉OK、電動麻將；無電梯；門口可停五六台車",
+  "first_seen_at": "2026-12-04T02:36+08:00",
+  "last_updated_at": "2026-12-04T02:36+08:00",
+  "source_list": [
+   "https://kafu.tw/light-house"
+  ],
+  "_merged_from": 1
+ },
+ {
+  "id": "diudiudang-dongshan",
+  "name": "丟丟噹親子樂園民宿",
+  "kind": "住宿",
+  "sub_type": "主題民宿",
+  "tags": [
+   "收費設施",
+   "宜蘭縣冬山鄉",
+   "主題民宿",
+   "來源官方"
+  ],
+  "price": "雙人房約每晚3,500元起；兩大一小含小床平日4,600元、假日5,200元",
+  "location": {
+   "city": "宜蘭縣",
+   "district": "冬山鄉",
+   "address": "水井二路35號、37號"
+  },
+  "hours": "訂房時間09:00-22:00",
+  "phone": "0905-777288（官網所列）",
+  "comment": "兩層樓彩虹滑梯加百坪戲水池生態池，放電…",
+  "image_url": "",
+  "image_note": "",
+  "source_url": "https://www.diudiudang.tw/",
+  "sources": [
+   "official",
+   "lodging"
+  ],
+  "collected_at": "2026-12-04T02:36+08:00",
+  "published_at": "",
+  "extra": "宜蘭縣民宿1303、1362號；百坪礦物質湧泉戲水池（水深80cm）；生態池划船釣魚餵魚；雙層20坪室內遊戲室彈跳床旋轉木馬；兩層樓高旋轉滑梯；房內溜滑梯鞦韆；官方Line：@211ujrwo",
+  "first_seen_at": "2026-12-04T02:36+08:00",
+  "last_updated_at": "2026-12-04T02:36+08:00",
+  "source_list": [
+   "https://www.diudiudang.tw/"
   ],
   "_merged_from": 1
  },
@@ -957,11 +1182,11 @@
    "pixnet",
    "lodging"
   ],
-  "collected_at": "2026-12-03",
+  "collected_at": "2026-12-04T02:36+08:00",
   "extra": "每房特色溜滑梯；兒童戲水池、電動車、攀岩獨木橋；室內遊戲室；烤肉區",
-  "published_at": "",
+  "published_at": "2023-10-02T16:00+08:00",
   "first_seen_at": "2026-12-03T00:00+08:00",
-  "last_updated_at": "2026-12-03T00:00+08:00",
+  "last_updated_at": "2026-12-04T02:36+08:00",
   "source_list": [
    "https://www.funtime.com.tw/blog/funtime/yilan-family-hotel"
   ],
@@ -1069,11 +1294,11 @@
    "pixnet",
    "lodging"
   ],
-  "collected_at": "2026-12-03",
+  "collected_at": "2026-12-04T02:36+08:00",
   "extra": "璀璨星空/粉紅馬車/小橋樹屋主題房；溜滑梯攀爬設施、室內星空投影；可包棟",
-  "published_at": "",
+  "published_at": "2023-10-02T16:00+08:00",
   "first_seen_at": "2026-12-03T00:00+08:00",
-  "last_updated_at": "2026-12-03T00:00+08:00",
+  "last_updated_at": "2026-12-04T02:36+08:00",
   "source_list": [
    "https://www.funtime.com.tw/blog/funtime/yilan-family-hotel"
   ],
@@ -1088,13 +1313,15 @@
    "收費設施",
    "宜蘭縣羅東鎮",
    "溫泉會館",
-   "來源Instagram"
+   "來源Instagram",
+   "親子飯店",
+   "來源YouTube"
   ],
   "price": "星隅客房18坪，房價依訂房方案",
   "location": {
    "city": "宜蘭縣",
    "district": "羅東鎮",
-   "address": "站前路262號"
+   "address": "宜蘭縣羅東鎮（詳細地址待彙整）"
   },
   "hours": "入住15:00／退房11:00（待確認）",
   "phone": "",
@@ -1103,17 +1330,19 @@
   "image_note": "thum.io 截圖代理（原為IG貼文頁截圖，帶IG登入彈窗遮罩）；IG原生熱連結易失效，故用代理圖",
   "source_url": "https://www.instagram.com/annnnyun/",
   "sources": [
-   "instagram"
+   "instagram",
+   "youtube"
   ],
-  "collected_at": "2026-12-03",
-  "extra": "高樓層俯瞰蘭陽平原可見龜山島；房內雙湯池碳酸氫鈉泉；兒童遊戲室、戶外泳池、籃球機賽車免投幣；大廳免費點心飲料",
-  "published_at": "",
+  "collected_at": "2026-12-04T02:43+08:00",
+  "extra": "高樓層俯瞰蘭陽平原可見龜山島；房內雙湯池碳酸氫鈉泉；兒童遊戲室、戶外泳池、籃球機賽車免投幣；大廳免費點心飲料；18坪星隅客房雙面景觀；戶外泳池、溫泉、兒童遊戲區；加贈傳藝中心門票｜影片發布 2026-12-03｜頻道：冠冠夫妻 In Your Life",
+  "published_at": "2026-12-03T10:00+08:00",
   "first_seen_at": "2026-12-03T00:00+08:00",
-  "last_updated_at": "2026-12-03T00:00+08:00",
+  "last_updated_at": "2026-12-04T02:43+08:00",
   "source_list": [
-   "https://www.instagram.com/annnnyun/"
+   "https://www.instagram.com/annnnyun/",
+   "https://www.youtube.com/watch?v=izXnkqaxnv4"
   ],
-  "_merged_from": 1
+  "_merged_from": 2
  },
  {
   "id": "songfeng-family-yilan",
@@ -1180,11 +1409,11 @@
    "pixnet",
    "lodging"
   ],
-  "collected_at": "2026-12-03",
+  "collected_at": "2026-12-04T02:36+08:00",
   "extra": "冰雪奇緣/閃電麥坤主題房；球池溜滑梯；可包棟烤肉；可借兒童澡盆；戶外庭園有兒童電動車",
-  "published_at": "",
+  "published_at": "2023-10-02T16:00+08:00",
   "first_seen_at": "2026-12-03T00:00+08:00",
-  "last_updated_at": "2026-12-03T00:00+08:00",
+  "last_updated_at": "2026-12-04T02:36+08:00",
   "source_list": [
    "https://www.funtime.com.tw/blog/funtime/yilan-family-hotel"
   ],
@@ -1294,7 +1523,7 @@
   ],
   "collected_at": "2026-12-03",
   "extra": "五星級（2024評鑑）；室內外遊戲室、電競室、溫泉泳池含兒童戲水池與滑水道；備嬰兒床澡盆溫奶器；有聯通房；評分4.9；戶外泳池含兒童迷你滑水道、電競遊樂室；6-12歲加床含餐1870元起",
-  "published_at": "",
+  "published_at": "2025-10-22T11:06+08:00",
   "first_seen_at": "2026-12-03T00:00+08:00",
   "last_updated_at": "2026-12-03T00:00+08:00",
   "source_list": [
@@ -1302,6 +1531,43 @@
    "https://www.klook.com/zh-TW/hotels/detail/279344-mu-jiao-xi-hotel"
   ],
   "_merged_from": 2
+ },
+ {
+  "id": "tongmengguo-slide-wujie",
+  "name": "童萌國溜滑梯親子民宿",
+  "kind": "住宿",
+  "sub_type": "主題民宿",
+  "tags": [
+   "收費設施",
+   "宜蘭縣五結鄉",
+   "主題民宿",
+   "來源官方"
+  ],
+  "price": "登記牌價約每晚4,200–4,800元；假日包棟20,800元含早餐（18人）",
+  "location": {
+   "city": "宜蘭縣",
+   "district": "五結鄉",
+   "address": "傳藝路一段46號"
+  },
+  "hours": "待彙整",
+  "phone": "(03)9502986、0905-118-798",
+  "comment": "每房溜滑梯，戲水池沙坑球池攀岩應有盡有",
+  "image_url": "",
+  "image_note": "",
+  "source_url": "https://twstay.com/RWD1/index.aspx?BNB=paradise",
+  "sources": [
+   "official",
+   "lodging"
+  ],
+  "collected_at": "2026-12-04T02:36+08:00",
+  "published_at": "",
+  "extra": "宜蘭縣民宿1717號，觀光署名冊營業中；3間房可住10人、包棟加床最多21人；兒童戲水池7–8月開放；電梯與無障礙坡道；奶瓶消毒鍋等嬰兒備品；禁寵物；近傳藝中心與冬山河親水公園",
+  "first_seen_at": "2026-12-04T02:36+08:00",
+  "last_updated_at": "2026-12-04T02:36+08:00",
+  "source_list": [
+   "https://twstay.com/RWD1/index.aspx?BNB=paradise"
+  ],
+  "_merged_from": 1
  },
  {
   "id": "milan-castle-yilan",
@@ -1331,11 +1597,11 @@
    "pixnet",
    "lodging"
   ],
-  "collected_at": "2026-12-03",
+  "collected_at": "2026-12-04T02:36+08:00",
   "extra": "手足球檯、糖果屋、兒童遊戲室、戲水池；提供嬰兒備品；可包棟",
-  "published_at": "",
+  "published_at": "2023-10-02T16:00+08:00",
   "first_seen_at": "2026-12-03T00:00+08:00",
-  "last_updated_at": "2026-12-03T00:00+08:00",
+  "last_updated_at": "2026-12-04T02:36+08:00",
   "source_list": [
    "https://www.funtime.com.tw/blog/funtime/yilan-family-hotel"
   ],
@@ -1554,11 +1820,11 @@
    "pixnet",
    "lodging"
   ],
-  "collected_at": "2026-12-03",
+  "collected_at": "2026-12-04T02:36+08:00",
   "extra": "小汽車遊樂區、大型溜滑梯、3D互動投影球池；提供嬰兒備品",
-  "published_at": "",
+  "published_at": "2023-10-02T16:00+08:00",
   "first_seen_at": "2026-12-03T00:00+08:00",
-  "last_updated_at": "2026-12-03T00:00+08:00",
+  "last_updated_at": "2026-12-04T02:36+08:00",
   "source_list": [
    "https://www.funtime.com.tw/blog/funtime/yilan-family-hotel"
   ],
@@ -1667,11 +1933,11 @@
    "pixnet",
    "lodging"
   ],
-  "collected_at": "2026-12-03",
+  "collected_at": "2026-12-04T02:36+08:00",
   "extra": "HELLOKITTY/魔法古堡主題房；室外滑梯、戲水池、電動車",
-  "published_at": "",
+  "published_at": "2023-10-02T16:00+08:00",
   "first_seen_at": "2026-12-03T00:00+08:00",
-  "last_updated_at": "2026-12-03T00:00+08:00",
+  "last_updated_at": "2026-12-04T02:36+08:00",
   "source_list": [
    "https://www.funtime.com.tw/blog/funtime/yilan-family-hotel"
   ],
@@ -1778,7 +2044,7 @@
   ],
   "collected_at": "2026-12-03",
   "extra": "溜滑梯親子房；大型兒童遊戲室（球池沙坑積木）；室內溫水泳池兒童戲水池；50公尺彩虹透明滑梯、玻璃空中吊橋；全室內不受天候影響",
-  "published_at": "",
+  "published_at": "2025-12-05T10:00+08:00",
   "first_seen_at": "2026-12-03T00:00+08:00",
   "last_updated_at": "2026-12-03T00:00+08:00",
   "source_list": [
@@ -1918,18 +2184,19 @@
   "hours": "入住15:00／退房12:00；泳池三溫暖至22:00",
   "phone": "03-558-2222",
   "comment": "親子房遊戲室分齡分區，放電到位",
-  "image_url": "https://image.thum.io/get/width/1200/noanimate/https://www.instagram.com/reels/DXZIp6ME1a-/",
+  "image_url": "https://image.thum.io/get/width/1200/noanimate/https://www.instagram.com/reel/DXZIp6ME1a-/",
   "image_note": "thum.io 截圖代理（原為IG貼文頁截圖，帶IG登入彈窗遮罩）；IG原生熱連結易失效，故用代理圖",
-  "source_url": "https://www.instagram.com/reels/DXZIp6ME1a-/",
+  "source_url": "https://www.instagram.com/reel/DXZIp6ME1a-/",
   "sources": [
    "instagram"
   ],
   "collected_at": "2026-12-03",
   "extra": "親子房木質玩具與浴缸；兒童遊戲區分大小孩/小小孩區；室內溫水泳池、三溫暖、DIY闖關、慶生會",
-  "published_at": "",
+  "published_at": "2026-04-21T19:53+08:00",
   "first_seen_at": "2026-12-03T00:00+08:00",
   "last_updated_at": "2026-12-03T00:00+08:00",
   "source_list": [
+   "https://www.instagram.com/reel/DXZIp6ME1a-/",
    "https://www.instagram.com/reels/DXZIp6ME1a-/"
   ],
   "_merged_from": 1
@@ -1970,6 +2237,45 @@
   "last_updated_at": "2026-12-03T00:00+08:00",
   "source_list": [
    "https://asiayo.com/event/camping.html"
+  ],
+  "_merged_from": 1
+ },
+ {
+  "id": "cowboy-star-village-yangmei",
+  "name": "牛仔星村（埔心牧場）",
+  "kind": "住宿",
+  "sub_type": "露營車營地",
+  "tags": [
+   "收費設施",
+   "桃園市楊梅區",
+   "露營車營地",
+   "來源部落格",
+   "來源官方"
+  ],
+  "price": "雙人房一泊三食約7,800元起",
+  "location": {
+   "city": "桃園市",
+   "district": "楊梅區",
+   "address": "幼獅路一段439號"
+  },
+  "hours": "待彙整",
+  "phone": "待彙整",
+  "comment": "西部牛仔風露營車，每車附專屬電動高爾夫…",
+  "image_url": "",
+  "image_note": "",
+  "source_url": "https://vivianexplore.tw/taiwan-family-camping/",
+  "sources": [
+   "pixnet",
+   "official",
+   "lodging"
+  ],
+  "collected_at": "2026-12-04T02:36+08:00",
+  "published_at": "2026-08-13T07:15+08:00",
+  "extra": "牧場園區目前停業、僅露營區設施可用（2026來源提示）；帳篷旁停住客專屬電動車；乾濕分離獨立衛浴；草地鞦韆溜滑梯沙坑；2歲以下不佔床免費同住；官方 cowboystar.com.tw",
+  "first_seen_at": "2026-12-04T02:36+08:00",
+  "last_updated_at": "2026-12-04T02:36+08:00",
+  "source_list": [
+   "https://vivianexplore.tw/taiwan-family-camping/"
   ],
   "_merged_from": 1
  },
@@ -2224,11 +2530,11 @@
    "pixnet",
    "lodging"
   ],
-  "collected_at": "2026-12-03",
+  "collected_at": "2026-12-04T02:36+08:00",
   "extra": "房內可遠眺湖景；草坪奔跑與採草莓體驗；露天碳酸氫鈉泉湯池",
-  "published_at": "",
+  "published_at": "2025-11-12T08:00+08:00",
   "first_seen_at": "2026-12-03T00:00+08:00",
-  "last_updated_at": "2026-12-03T00:00+08:00",
+  "last_updated_at": "2026-12-04T02:36+08:00",
   "source_list": [
    "https://parenting.com.tw/article/6001470"
   ],
@@ -2270,6 +2576,42 @@
   "last_updated_at": "2026-12-03T00:00+08:00",
   "source_list": [
    "https://followtotravel.com/camping-in-miaoli/"
+  ],
+  "_merged_from": 1
+ },
+ {
+  "id": "feiniu-wuniussen-hotel",
+  "name": "飛牛牧場舞牛森飯店",
+  "kind": "住宿",
+  "sub_type": "親子飯店",
+  "tags": [
+   "收費設施",
+   "苗栗縣通霄鎮",
+   "親子飯店",
+   "來源YouTube"
+  ],
+  "price": "一泊二食價格待彙整",
+  "location": {
+   "city": "苗栗縣",
+   "district": "通霄鎮",
+   "address": "苗栗縣通霄鎮南和里166號（飛牛牧場園區內）"
+  },
+  "hours": "待彙整",
+  "phone": "037-782-999",
+  "comment": "牧場新飯店訂房網訂不到",
+  "image_url": "https://i.ytimg.com/vi/ejZmq4d4Xeg/hqdefault.jpg",
+  "image_note": "YouTube 影片縮圖（小豬豬飼養員）",
+  "source_url": "https://www.youtube.com/watch?v=ejZmq4d4Xeg",
+  "sources": [
+   "youtube"
+  ],
+  "collected_at": "2026-12-04T02:43+08:00",
+  "extra": "飛牛牧場全新飯店，Agoda、Booking 訂不到，須向牧場預訂｜影片發布 2026-01-16｜頻道：小豬豬飼養員",
+  "published_at": "2026-01-16T19:01+08:00",
+  "first_seen_at": "2026-12-04T02:43+08:00",
+  "last_updated_at": "2026-12-04T02:43+08:00",
+  "source_list": [
+   "https://www.youtube.com/watch?v=ejZmq4d4Xeg"
   ],
   "_merged_from": 1
  },
@@ -2452,7 +2794,7 @@
   ],
   "collected_at": "2026-12-03",
   "extra": "家庭景觀房有小客廳大沙發；海景泳池；11F餐酒館PAVO；生日佈置貼心",
-  "published_at": "",
+  "published_at": "2025-10-18T23:57+08:00",
   "first_seen_at": "2026-12-03T00:00+08:00",
   "last_updated_at": "2026-12-03T00:00+08:00",
   "source_list": [
@@ -2599,12 +2941,12 @@
    "official",
    "platform"
   ],
-  "collected_at": "2026-12-03",
-  "extra": "60K+已訂購，評分4.8",
+  "collected_at": "2026-12-04T02:25+08:00",
+  "extra": "60K+已訂購，評分4.8；官方現場促銷全票699（常態檔期2026-09-19至12/27），KKday纜車套票880另計",
   "published_at": "",
   "image_note": "",
   "first_seen_at": "2026-12-03T00:00+08:00",
-  "last_updated_at": "2026-12-03T00:00+08:00",
+  "last_updated_at": "2026-12-04T02:25+08:00",
   "source_list": [
    "https://www.kkday.com/zh-tw/product/18440-taiwan-formosan-aboriginal-culture-village-sun-moon-lake-ropeway-ticket"
   ],
@@ -2683,6 +3025,42 @@
   "last_updated_at": "2026-12-03T00:00+08:00",
   "source_list": [
    "https://www.kkday.com/zh-tw/product/526817"
+  ],
+  "_merged_from": 1
+ },
+ {
+  "id": "hehuanshan-forest-recreation",
+  "name": "合歡山國家森林遊樂區",
+  "kind": "景點",
+  "sub_type": "自然遊憩",
+  "tags": [
+   "公家設施",
+   "南投縣仁愛鄉",
+   "自然遊憩",
+   "來源官方"
+  ],
+  "price": "免費（免收門票，停車場另計：小型車假日每半小時30元）",
+  "location": {
+   "city": "南投縣",
+   "district": "仁愛鄉",
+   "address": "972 花蓮縣秀林鄉關原65號（跨南投縣仁愛鄉）"
+  },
+  "hours": "松雪樓 07:00-20:00；合歡山莊 08:00-17:00（休館中僅開放販賣部）",
+  "phone": "松雪樓:(049)2802980",
+  "comment": "台灣首座森林遊樂區，登百岳賞雪觀星海",
+  "image_url": "https://www.forest.gov.tw/Attachments/ArticlePicture/10000173/Img/1dd734af96a04ca98b06649a0ab82dc8.jpg",
+  "image_note": "農業部林業及自然保育署官網代表圖",
+  "source_url": "https://www.forest.gov.tw/0000173",
+  "sources": [
+   "official"
+  ],
+  "collected_at": "2026-12-04T02:35+08:00",
+  "published_at": "",
+  "extra": "跨南投縣仁愛鄉與花蓮縣秀林鄉；松雪樓小年夜暫停住宿、除夕休園",
+  "first_seen_at": "2026-12-04T02:35+08:00",
+  "last_updated_at": "2026-12-04T02:35+08:00",
+  "source_list": [
+   "https://www.forest.gov.tw/0000173"
   ],
   "_merged_from": 1
  },
@@ -2776,7 +3154,7 @@
    "district": "仁愛鄉",
    "address": "南投縣仁愛鄉萬豐村萬大山林巷"
   },
-  "hours": "07:00-17:00（依季節調整）",
+  "hours": "08:00-17:00",
   "phone": "049-2803281",
   "comment": "全台賞楓代表，吊橋溪谷秘境",
   "image_url": "",
@@ -2784,12 +3162,12 @@
   "sources": [
    "official"
   ],
-  "collected_at": "2026-12-03",
+  "collected_at": "2026-12-04T02:35+08:00",
   "extra": "11-1月楓紅季；市民、學生、軍警半票；搭大眾運輸持票根享優待",
   "published_at": "",
   "image_note": "",
   "first_seen_at": "2026-12-03T00:00+08:00",
-  "last_updated_at": "2026-12-03T00:00+08:00",
+  "last_updated_at": "2026-12-04T02:35+08:00",
   "source_list": [
    "https://awd.forest.gov.tw/"
   ],
@@ -3121,7 +3499,7 @@
   ],
   "collected_at": "2026-12-03",
   "extra": "山訓挑戰區（圓盤滑索、馬鐙橋、三索橋、攀岩板）適合13歲以上需家長陪同；兒童遊戲區溜滑梯旋轉椅；免費停車場、公廁乾淨",
-  "published_at": "",
+  "published_at": "2026-01-13T11:40+08:00",
   "first_seen_at": "2026-12-03T00:00+08:00",
   "last_updated_at": "2026-12-03T00:00+08:00",
   "source_list": [
@@ -3423,7 +3801,7 @@
   ],
   "collected_at": "2026-12-03",
   "extra": "南投縣府斥資5,000萬元，2024-10-11啟用；滑輪賽道、白沙坑、彈跳床、土星旋轉木馬",
-  "published_at": "",
+  "published_at": "2026-01-27T12:56+08:00",
   "first_seen_at": "2026-12-03T00:00+08:00",
   "last_updated_at": "2026-12-03T00:00+08:00",
   "source_list": [
@@ -3733,6 +4111,189 @@
   "_merged_from": 1
  },
  {
+  "id": "ptt-taichungbun-1714832180-enjoy-eco",
+  "name": "享自在生態園區",
+  "kind": "景點",
+  "sub_type": "農場體驗",
+  "tags": [
+   "收費設施",
+   "台中市北屯區",
+   "農場體驗",
+   "來源論壇"
+  ],
+  "price": "門票100元；70歲以上與6歲以下免費",
+  "location": {
+   "city": "台中市",
+   "district": "北屯區",
+   "address": "台中市北屯區東山路二段民興巷民興路207-5號"
+  },
+  "hours": "週一至週五 10:00-17:00；週末 10:00-17:30",
+  "phone": "",
+  "comment": "大坑山區親子農場，停車多場",
+  "image_url": "",
+  "image_note": "",
+  "source_url": "https://www.ptt.cc/bbs/TaichungBun/M.1714832180.A.D9B.html",
+  "sources": [
+   "ptt",
+   "forum"
+  ],
+  "extra": "神秘客評比文：位於大坑山區，三個停車場停車方便；森林住宿園區內劃設親子農場區",
+  "published_at": "2024-05-04T22:16+08:00",
+  "collected_at": "2026-12-04T02:43+08:00",
+  "first_seen_at": "2026-12-04T02:43+08:00",
+  "last_updated_at": "2026-12-04T02:43+08:00",
+  "source_list": [
+   "https://www.ptt.cc/bbs/TaichungBun/M.1714832180.A.D9B.html"
+  ],
+  "_merged_from": 1
+ },
+ {
+  "id": "ptt-taichungbun-1714832180-jingye-rabbit",
+  "name": "京業馬場兔樂園",
+  "kind": "景點",
+  "sub_type": "農場體驗",
+  "tags": [
+   "收費設施",
+   "台中市石岡區",
+   "農場體驗",
+   "來源論壇"
+  ],
+  "price": "90公分以上150元",
+  "location": {
+   "city": "台中市",
+   "district": "石岡區",
+   "address": "台中市石岡區豐勢路山下巷3-3-2號"
+  },
+  "hours": "週三及週末 09:30-17:00",
+  "phone": "",
+  "comment": "半圈養找水豚，員工解說細心",
+  "image_url": "",
+  "image_note": "",
+  "source_url": "https://www.ptt.cc/bbs/TaichungBun/M.1714832180.A.D9B.html",
+  "sources": [
+   "ptt",
+   "forum"
+  ],
+  "extra": "神秘客評比文：中市同理心協會之家配合農場、動物可領養；半圈養風格原始；員工一路宣導正確餵飼方式並解說動物習性、可與鴕鳥拍照；帶走秘徑靜靜觀察水豚媽媽帶寶；附專屬停車場",
+  "published_at": "2024-05-04T22:16+08:00",
+  "collected_at": "2026-12-04T02:43+08:00",
+  "first_seen_at": "2026-12-04T02:43+08:00",
+  "last_updated_at": "2026-12-04T02:43+08:00",
+  "source_list": [
+   "https://www.ptt.cc/bbs/TaichungBun/M.1714832180.A.D9B.html"
+  ],
+  "_merged_from": 1
+ },
+ {
+  "id": "isabel-bakery-factory-daya",
+  "name": "伊莎貝爾烘焙觀光工廠",
+  "kind": "景點",
+  "sub_type": "科教場館",
+  "tags": [
+   "免費設施",
+   "台中市大雅區",
+   "科教場館",
+   "來源部落格"
+  ],
+  "price": "免費（DIY體驗課程另計）",
+  "location": {
+   "city": "台中市",
+   "district": "大雅區",
+   "address": "台中市大雅區中清路三段735號"
+  },
+  "hours": "每日 10:00-17:30",
+  "phone": "04-25687890",
+  "comment": "糖果屋城堡打卡，互動遊戲餅乾試吃",
+  "image_url": "https://pimg.1px.tw/blog/roxfungkimo/post/900592126033934736/900592187803451370.jpg",
+  "image_note": "og:image 取自來源部落格文章",
+  "source_url": "https://roxfungkimo.pixnet.net/blog/posts/900592126033934736",
+  "sources": [
+   "pixnet",
+   "blog"
+  ],
+  "collected_at": "2026-12-04T02:26+08:00",
+  "published_at": "2026-05-28T15:41+08:00",
+  "extra": "巨大糖果屋城堡童話場景；魔法廚房互動遊戲憑證件借遊戲卡；透明玻璃看自動化產線；餅乾Cake免費試吃、咖啡熱茶免費；可預約烘焙DIY；冷氣強雨天備案",
+  "first_seen_at": "2026-12-04T02:26+08:00",
+  "last_updated_at": "2026-12-04T02:26+08:00",
+  "source_list": [
+   "https://roxfungkimo.pixnet.net/blog/posts/900592126033934736"
+  ],
+  "_merged_from": 1
+ },
+ {
+  "id": "baxianshan-forest-recreation",
+  "name": "八仙山國家森林遊樂區",
+  "kind": "景點",
+  "sub_type": "自然遊憩",
+  "tags": [
+   "公家設施",
+   "台中市和平區",
+   "自然遊憩",
+   "來源官方"
+  ],
+  "price": "假日全票150元、優待票100元、半票75元、優待票10元（65歲以上、3-6歲）",
+  "location": {
+   "city": "台中市",
+   "district": "和平區",
+   "address": "424 台中市和平區東關路一段200之8號"
+  },
+  "hours": "園區開園 06:30-17:00",
+  "phone": "(04)2595-1214",
+  "comment": "昔日三大林場，健行賞鳥尋林業史蹟",
+  "image_url": "https://www.forest.gov.tw/Attachments/ArticlePicture/10000186/Img/1e7adfb8e42d4f9b8697249470dcc5a4.jpg",
+  "image_note": "農業部林業及自然保育署官網代表圖",
+  "source_url": "https://www.forest.gov.tw/0000186",
+  "sources": [
+   "official"
+  ],
+  "collected_at": "2026-12-04T02:35+08:00",
+  "published_at": "",
+  "extra": "親水區每週四維護暫停開放；谷關七雄之首八仙山可登頂",
+  "first_seen_at": "2026-12-04T02:35+08:00",
+  "last_updated_at": "2026-12-04T02:35+08:00",
+  "source_list": [
+   "https://www.forest.gov.tw/0000186"
+  ],
+  "_merged_from": 1
+ },
+ {
+  "id": "taichung-aquarium-qingxi",
+  "name": "台中海洋館",
+  "kind": "景點",
+  "sub_type": "動物園水族",
+  "tags": [
+   "收費設施",
+   "台中市清水區",
+   "動物園水族",
+   "來源YouTube"
+  ],
+  "price": "價格待彙整（線上預約制購票）",
+  "location": {
+   "city": "台中市",
+   "district": "清水區",
+   "address": "台中市清水區海洋路168號"
+  },
+  "hours": "09:30-17:30（最後入場16:30），週二休館",
+  "phone": "04-2657-0518",
+  "comment": "水母企鵝濕地中部首海生館",
+  "image_url": "https://i.ytimg.com/vi/wE5knWm12os/hqdefault.jpg",
+  "image_note": "YouTube 影片縮圖（三隻手一起去旅行）",
+  "source_url": "https://www.youtube.com/watch?v=wE5knWm12os",
+  "sources": [
+   "youtube"
+  ],
+  "collected_at": "2026-12-04T02:43+08:00",
+  "extra": "中部第一座海生館，五層樓八大展區；蓮型展缸、全台最大水母區、親子戲水濕地區；公車178/179/309可達｜影片發布 2026-08-02｜頻道：三隻手一起去旅行",
+  "published_at": "2026-08-02T13:50+08:00",
+  "first_seen_at": "2026-12-04T02:43+08:00",
+  "last_updated_at": "2026-12-04T02:43+08:00",
+  "source_list": [
+   "https://www.youtube.com/watch?v=wE5knWm12os"
+  ],
+  "_merged_from": 1
+ },
+ {
   "id": "taichung-coastline-daytrip",
   "name": "台中海線免門票五景點",
   "kind": "景點",
@@ -3816,26 +4377,26 @@
    "來源Google",
    "來源論壇"
   ],
-  "price": "入場價格待彙整（騎馬等體驗另收費）",
+  "price": "園區全票150元(16-65歲)、優待票100元(16歲以下學生/65歲以上/25人以上團體/軍警)；3歲以下、設籍后里豐原居民、身障者及1名陪同免費；牽乘騎馬體驗另收200元；馬戲團套票約350元起(含入園)",
   "location": {
    "city": "台中市",
    "district": "后里區",
-   "address": "台中市后里區春城路一段511號"
+   "address": "台中市后里區寺山路41號"
   },
-  "hours": "週一至週五09:00-17:00；週六日08:30-17:30",
-  "phone": "待彙整",
+  "hours": "09:30-17:00（週三固定休園，7-8月暑期不休園，依官網公告）",
+  "phone": "04-2558-8018",
   "comment": "喂馬騎馬親近小馬駒，親子超療癒",
   "image_url": "",
   "source_url": "https://travelguidetaiwan.com/zh-tw/taichung/activities/houli-horse-ranch",
   "sources": [
    "google"
   ],
-  "collected_at": "2026-12-03",
-  "extra": "可搭配麗樂園、三井Outlet安排后里一日",
+  "collected_at": "2026-12-04T02:10+08:00",
+  "extra": "民營轉型馬術體驗園區；瘋馬大馬戲團套票含入園，線上購票380元起贈停車；可串麗寶樂園、三井Outlet一日遊；可搭配麗樂園、三井Outlet安排后里一日",
   "published_at": "",
   "image_note": "",
   "first_seen_at": "2026-12-03T00:00+08:00",
-  "last_updated_at": "2026-12-03T00:00+08:00",
+  "last_updated_at": "2026-12-04T02:10+08:00",
   "source_list": [
    "https://travelguidetaiwan.com/zh-tw/taichung/activities/houli-horse-ranch"
   ],
@@ -3916,6 +4477,43 @@
   "_merged_from": 1
  },
  {
+  "id": "ptt-travel-1791892118-mazuculture-park",
+  "name": "大安港媽祖文化園區",
+  "kind": "景點",
+  "sub_type": "人文史跡",
+  "tags": [
+   "公家設施",
+   "台中市大安區",
+   "人文史跡",
+   "來源論壇"
+  ],
+  "price": "待彙整",
+  "location": {
+   "city": "台中市",
+   "district": "大安區",
+   "address": "台中市大安區中山北路（大安港媽祖文化園區）"
+  },
+  "hours": "待彙整",
+  "phone": "",
+  "comment": "53公尺媽祖雕像，海線新地標",
+  "image_url": "",
+  "image_note": "",
+  "source_url": "https://www.ptt.cc/bbs/travel/M.1791892118.A.93B.html",
+  "sources": [
+   "ptt",
+   "forum"
+  ],
+  "extra": "2026年10月初開幕；媽祖雕像含基座高53.6公尺，台中海線人氣新地標；網友real回访：剛開幕＋連假車位不夠要等位；園內有停車場",
+  "published_at": "2026-10-13T19:48+08:00",
+  "collected_at": "2026-12-04T02:43+08:00",
+  "first_seen_at": "2026-12-04T02:43+08:00",
+  "last_updated_at": "2026-12-04T02:43+08:00",
+  "source_list": [
+   "https://www.ptt.cc/bbs/travel/M.1791892118.A.93B.html"
+  ],
+  "_merged_from": 1
+ },
+ {
   "id": "dajia-creek-eco-park",
   "name": "大甲溪畔生態公園（后里橋下共融公園）",
   "kind": "景點",
@@ -3945,7 +4543,7 @@
   ],
   "collected_at": "2026-12-03",
   "extra": "溜滑梯、沙坑、北歐造型攀爬架、彈跳床；旁有Ubike站可騎往忘憂谷",
-  "published_at": "",
+  "published_at": "2024-05-17T12:00+08:00",
   "first_seen_at": "2026-12-03T00:00+08:00",
   "last_updated_at": "2026-12-03T00:00+08:00",
   "source_list": [
@@ -3987,6 +4585,42 @@
   "last_updated_at": "2026-12-03T00:00+08:00",
   "source_list": [
    "https://place.nater.idv.tw/attractions/taichung/dajia-district/dajia-tieshan-shan-scenic-area/"
+  ],
+  "_merged_from": 1
+ },
+ {
+  "id": "daxueshan-forest-recreation",
+  "name": "大雪山國家森林遊樂區",
+  "kind": "景點",
+  "sub_type": "自然遊憩",
+  "tags": [
+   "公家設施",
+   "台中市和平區",
+   "自然遊憩",
+   "來源官方"
+  ],
+  "price": "假日全票200元、優待票150元、半票100元、優待票10元（65歲以上、3-6歲）",
+  "location": {
+   "city": "台中市",
+   "district": "和平區",
+   "address": "424 台中市和平區雪山路18號"
+  },
+  "hours": "園區開放 06:30-17:00；遊客中心 08:00-17:00",
+  "phone": "(04)2587-7902",
+  "comment": "雪山神木與楓紅星空，高山生態豐富",
+  "image_url": "https://www.forest.gov.tw/Attachments/ArticlePicture/10000185/Img/18d84ef9a9144eecbb22def0d4493040.jpg",
+  "image_note": "農業部林業及自然保育署官網代表圖",
+  "source_url": "https://www.forest.gov.tw/0000185",
+  "sources": [
+   "official"
+  ],
+  "collected_at": "2026-12-04T02:35+08:00",
+  "published_at": "",
+  "extra": "",
+  "first_seen_at": "2026-12-04T02:35+08:00",
+  "last_updated_at": "2026-12-04T02:35+08:00",
+  "source_list": [
+   "https://www.forest.gov.tw/0000185"
   ],
   "_merged_from": 1
  },
@@ -4193,7 +4827,7 @@
    "district": "和平區",
    "address": "台中市和平區武陵路3號"
   },
-  "hours": "07:00-15:00入園（步道依管制時間）",
+  "hours": "園區24小時開放（配合武陵農場）；武陵山莊櫃台 08:00-17:00",
   "phone": "04-25901201",
   "comment": "雪山腳下楓紅森林，親子散步",
   "image_url": "",
@@ -4201,12 +4835,12 @@
   "sources": [
    "official"
   ],
-  "collected_at": "2026-12-03",
+  "collected_at": "2026-12-04T02:35+08:00",
   "extra": "10-12月楓紅及變葉季；住宿需先上網預約",
   "published_at": "",
   "image_note": "",
   "first_seen_at": "2026-12-03T00:00+08:00",
-  "last_updated_at": "2026-12-03T00:00+08:00",
+  "last_updated_at": "2026-12-04T02:35+08:00",
   "source_list": [
    "https://wuling.forest.gov.tw/"
   ],
@@ -4323,6 +4957,80 @@
   "_merged_from": 1
  },
  {
+  "id": "ptt-taichungbun-1714832180-barefoot-farm",
+  "name": "赤腳ㄚ生態農莊",
+  "kind": "景點",
+  "sub_type": "農場體驗",
+  "tags": [
+   "收費設施",
+   "台中市大雅區",
+   "農場體驗",
+   "來源論壇"
+  ],
+  "price": "100公分以下兒童100元/100公分以上150元/長者100元",
+  "location": {
+   "city": "台中市",
+   "district": "大雅區",
+   "address": "台中市大雅區雅潭路三段500號"
+  },
+  "hours": "週一至週日 09:00-18:00",
+  "phone": "",
+  "comment": "淺戲水池適幼童，幼稚園最愛",
+  "image_url": "",
+  "image_note": "",
+  "source_url": "https://www.ptt.cc/bbs/TaichungBun/M.1714832180.A.D9B.html",
+  "sources": [
+   "ptt",
+   "forum"
+  ],
+  "extra": "神秘客評比文：近74快速交通方便、佔地廣大有室内外區；戲水池水深僅及大人腳踝適合小小孩；DIY手作教室、草皮菜園、魚群生態區；假日魔術雜耍街頭藝人；幼稚園戶外教學熱點",
+  "published_at": "2024-05-04T22:16+08:00",
+  "collected_at": "2026-12-04T02:43+08:00",
+  "first_seen_at": "2026-12-04T02:43+08:00",
+  "last_updated_at": "2026-12-04T02:43+08:00",
+  "source_list": [
+   "https://www.ptt.cc/bbs/TaichungBun/M.1714832180.A.D9B.html"
+  ],
+  "_merged_from": 1
+ },
+ {
+  "id": "ptt-babymother-1769003225-yuliao-park",
+  "name": "魚寮公園（梧棲航海主題）",
+  "kind": "景點",
+  "sub_type": "公園綠地",
+  "tags": [
+   "免費設施",
+   "台中市梧棲區",
+   "公園綠地",
+   "來源論壇"
+  ],
+  "price": "免費",
+  "location": {
+   "city": "台中市",
+   "district": "梧棲區",
+   "address": "台中市梧棲區悟北路（梧棲魚寮公園）"
+  },
+  "hours": "全天候開放（玩水設施有固定開放時段）",
+  "phone": "",
+  "comment": "水道滑梯免費停車，缺遮陽沒廁所",
+  "image_url": "https://i.mopix.cc/IhaniX.jpg",
+  "image_note": "PTT 網友實拍巨型溜滑梯",
+  "source_url": "https://www.ptt.cc/bbs/BabyMother/M.1769003225.A.828.html",
+  "sources": [
+   "ptt",
+   "forum"
+  ],
+  "extra": "2025新建：台中首座有玩水設施的公園；航海主題巨型溜滑梯適合大孩子、帆船造型溜滑梯適合低幼；有洗手台、旁邊免費停車場；缺點遮陽少、無廁所（借附近廟宇）；可順路三井海洋館",
+  "published_at": "2026-01-21T21:46+08:00",
+  "collected_at": "2026-12-04T02:43+08:00",
+  "first_seen_at": "2026-12-04T02:43+08:00",
+  "last_updated_at": "2026-12-04T02:43+08:00",
+  "source_list": [
+   "https://www.ptt.cc/bbs/BabyMother/M.1769003225.A.828.html"
+  ],
+  "_merged_from": 1
+ },
+ {
   "id": "lihpao-amusement-park",
   "name": "麗寶樂園",
   "kind": "景點",
@@ -4386,12 +5094,12 @@
    "official",
    "platform"
   ],
-  "collected_at": "2026-12-03",
-  "extra": "2026-11-03查價：Klook全票799、Trip.com719、KKday含高鐵1099；馬拉灣10/27起季節休園；效期至2027-06-30",
+  "collected_at": "2026-12-04T02:25+08:00",
+  "extra": "2026-11-03查價：Klook全票799、Trip.com719、KKday含高鐵1099；馬拉灣10/27起季節休園；效期至2027-06-30；2026-12查證：現場全票899與Klook 799兩價維持不變",
   "published_at": "2026-03-26T21:57+08:00",
   "image_note": "",
   "first_seen_at": "2026-12-03T00:00+08:00",
-  "last_updated_at": "2026-12-03T00:00+08:00",
+  "last_updated_at": "2026-12-04T02:25+08:00",
   "source_list": [
    "https://smartsavebella.com/lihpao-land-ticket-cheap"
   ],
@@ -4408,7 +5116,7 @@
    "遊樂園",
    "來源論壇"
   ],
-  "price": "待彙整（建議買陸地门票＋親子農場聯票）",
+  "price": "待彙整（建議買陸地門票＋親子農場聯票）",
   "location": {
    "city": "台中市",
    "district": "后里區",
@@ -4453,20 +5161,21 @@
   },
   "hours": "待彙整（預約制，以官網公告為準）",
   "comment": "免門票互動加油站體驗，冷氣雨天備案",
-  "source_url": "https://roxfungkimo.pixnet.net/blog",
+  "source_url": "https://roxfungkimo.pixnet.net/blog/posts/952974499798856298",
   "sources": [
    "pixnet",
    "blog"
   ],
-  "collected_at": "2026-12-03",
+  "collected_at": "2026-12-04T02:26+08:00",
   "extra": "領感應解密小卡玩互動設施；可穿石油工程師服裝拍照；近捷運市政府站",
-  "image_url": "https://s3.1px.tw/blog/common/avatar/blog_cover_light.jpg",
+  "image_url": "https://pimg.1px.tw/blog/roxfungkimo/post/952974499798856298/952974630162021621.jpg",
   "image_note": "og:image 取自來源部落格文章",
-  "published_at": "",
+  "published_at": "2026-10-23T01:19+08:00",
   "phone": "",
   "first_seen_at": "2026-12-03T00:00+08:00",
-  "last_updated_at": "2026-12-03T00:00+08:00",
+  "last_updated_at": "2026-12-04T02:26+08:00",
   "source_list": [
+   "https://roxfungkimo.pixnet.net/blog/posts/952974499798856298",
    "https://roxfungkimo.pixnet.net/blog"
   ],
   "_merged_from": 1
@@ -4614,7 +5323,7 @@
   ],
   "collected_at": "2026-12-03",
   "extra": "網友避災：三歲以下入場基本只是陪跑；室內遊戲區評價差；假日停車停科教館一小時30元",
-  "published_at": "",
+  "published_at": "2014-12-07T21:24+08:00",
   "first_seen_at": "2026-12-03T00:00+08:00",
   "last_updated_at": "2026-12-03T00:00+08:00",
   "source_list": [
@@ -4836,7 +5545,7 @@
   ],
   "collected_at": "2026-12-03",
   "extra": "全程2.8公里、走完約2小時20分；適合親子健行、地質科普",
-  "published_at": "",
+  "published_at": "2024-07-19T16:18+08:00",
   "first_seen_at": "2026-12-03T00:00+08:00",
   "last_updated_at": "2026-12-03T00:00+08:00",
   "source_list": [
@@ -5103,12 +5812,12 @@
    "official",
    "platform"
   ],
-  "collected_at": "2026-12-03",
-  "extra": "80K+已訂購，評分4.8",
+  "collected_at": "2026-12-04T02:25+08:00",
+  "extra": "80K+已訂購，評分4.8；ibon通路一日樂Fun券200元（使用效期2026-09-20至2027-09-15）",
   "published_at": "",
   "image_note": "",
   "first_seen_at": "2026-12-03T00:00+08:00",
-  "last_updated_at": "2026-12-03T00:00+08:00",
+  "last_updated_at": "2026-12-04T02:25+08:00",
   "source_list": [
    "https://www.kkday.com/zh-tw/product/34133"
   ],
@@ -5334,11 +6043,47 @@
   ],
   "collected_at": "2026-12-03",
   "extra": "終點剪刀石需攀爬大石塊，適合大孩子；天氣好可遠眺林口台地",
-  "published_at": "",
+  "published_at": "2024-11-01T17:57+08:00",
   "first_seen_at": "2026-12-03T00:00+08:00",
   "last_updated_at": "2026-12-03T00:00+08:00",
   "source_list": [
    "https://m.mobile01.com/topicdetail.php?f=628&t=7037492"
+  ],
+  "_merged_from": 1
+ },
+ {
+  "id": "tainan-tourism-factory-route",
+  "name": "台南觀光工廠兩大主題路線",
+  "kind": "景點",
+  "sub_type": "博物館教育",
+  "tags": [
+   "收費設施",
+   "台南市",
+   "博物館教育",
+   "來源YouTube"
+  ],
+  "price": "價格待彙整（各工廠另計）",
+  "location": {
+   "city": "台南市",
+   "district": "",
+   "address": "台南市（臺南市政府規劃兩大主題路線，沿線多間觀光工廠）"
+  },
+  "hours": "待彙整（依各工廠公告）",
+  "phone": "待彙整",
+  "comment": "美食彩妝DIY路線玩透透",
+  "image_url": "https://i.ytimg.com/vi/zQIUbz_wIkw/hqdefault.jpg",
+  "image_note": "YouTube 影片縮圖（我是馬鈴薯小姐雁靈）",
+  "source_url": "https://www.youtube.com/watch?v=zQIUbz_wIkw",
+  "sources": [
+   "youtube"
+  ],
+  "collected_at": "2026-12-04T02:43+08:00",
+  "extra": "DAY1私藏味蕾美食樂章路線含奇美博物館（09:30-17:30）；DAY2彩妝保養互動體驗路線｜影片發布 2026-10-18｜頻道：我是馬鈴薯小姐雁靈",
+  "published_at": "2026-10-18T19:00+08:00",
+  "first_seen_at": "2026-12-04T02:43+08:00",
+  "last_updated_at": "2026-12-04T02:43+08:00",
+  "source_list": [
+   "https://www.youtube.com/watch?v=zQIUbz_wIkw"
   ],
   "_merged_from": 1
  },
@@ -5371,7 +6116,7 @@
   ],
   "collected_at": "2026-12-03",
   "extra": "網友：可奔跑大叫不影響他人，適合野餐曬太陽搭逛奇美博物館",
-  "published_at": "",
+  "published_at": "2024-02-12T01:16+08:00",
   "first_seen_at": "2026-12-03T00:00+08:00",
   "last_updated_at": "2026-12-03T00:00+08:00",
   "source_list": [
@@ -5445,7 +6190,7 @@
   ],
   "collected_at": "2026-12-03",
   "extra": "常與新化區農會合作農遊活動（臺南鳳梨季）",
-  "published_at": "",
+  "published_at": "2024-04-28T21:05+08:00",
   "first_seen_at": "2026-12-03T00:00+08:00",
   "last_updated_at": "2026-12-03T00:00+08:00",
   "source_list": [
@@ -5534,33 +6279,37 @@
    "收費設施",
    "台南市玉井區",
    "農場體驗",
-   "來源論壇"
+   "來源論壇",
+   "台南市大內區",
+   "來源Instagram"
   ],
   "price": "待彙整（新親子館試營運期間划算）",
   "location": {
    "city": "台南市",
    "district": "玉井區",
-   "address": "台南市玉井區層林里125號"
+   "address": "台南市大內區二溪里其子瓦60號"
   },
-  "hours": "待彙整",
+  "hours": "平日 09:00-17:00／假日 08:00-17:00",
   "phone": "",
-  "comment": "新親子館室內不怕冷，颼馬秀",
-  "image_url": "",
-  "image_note": "",
+  "comment": "氣墊水池溜滑梯，小火車馬術秀",
+  "image_url": "https://image.thum.io/get/width/1200/noanimate/https://www.instagram.com/reel/DbZntKLTtRC/",
+  "image_note": "thum.io 截圖代理（原為IG貼文頁截圖，帶IG登入彈窗遮罩）；IG原生熱連結易失效，故用代理圖",
   "source_url": "https://dcard.tw/f/travel/p/260802408",
   "sources": [
    "dcard",
-   "forum"
+   "forum",
+   "instagram"
   ],
-  "collected_at": "2026-12-03",
-  "extra": "DCard10人家庭遊記：新開親子館有球池迷宮滑梯、室內不怕台南冬天氣溫；可看飆馬秀、動物互動餵食；建議住玉井免塞車，可搭配左鎮化石園區",
-  "published_at": "",
+  "collected_at": "2026-12-04T02:17+08:00",
+  "extra": "DCard10人家庭遊記：新開親子館有球池迷宮滑梯、室內不怕台南冬天氣溫；可看飆馬秀、動物互動餵食；建議住玉井免塞車，可搭配左鎮化石園區；8/31前12歲以下免門票；氣墊溜滑梯水池、室內球池、動物餵食、特技馬術秀、小火車；室內親子館營業到16:30",
+  "published_at": "2026-07-30T10:30+08:00",
   "first_seen_at": "2026-12-03T00:00+08:00",
-  "last_updated_at": "2026-12-03T00:00+08:00",
+  "last_updated_at": "2026-12-04T02:17+08:00",
   "source_list": [
-   "https://dcard.tw/f/travel/p/260802408"
+   "https://dcard.tw/f/travel/p/260802408",
+   "https://www.instagram.com/reel/DbZntKLTtRC/"
   ],
-  "_merged_from": 1
+  "_merged_from": 2
  },
  {
   "id": "changduanshu-ranch",
@@ -5649,13 +6398,13 @@
    "來源Facebook",
    "來源官方"
   ],
-  "price": "價格待彙整",
+  "price": "全票700元（平日優惠499元）、學童票600元（平日優惠380元）、幼童票另計；3歲以下免費",
   "location": {
    "city": "台南市",
    "district": "學甲區",
    "address": "地址待彙整"
   },
-  "hours": "待彙整",
+  "hours": "全年無休 09:00-17:00",
   "comment": "南部大型野生動物園近距離",
   "image_url": "",
   "image_note": "圖片待彙整",
@@ -5664,12 +6413,12 @@
    "facebook",
    "official"
   ],
-  "collected_at": "2026-12-03",
+  "collected_at": "2026-12-04T02:10+08:00",
   "extra": "2026動物行為豐富化比賽得獎園區",
   "published_at": "",
   "phone": "",
   "first_seen_at": "2026-12-03T00:00+08:00",
-  "last_updated_at": "2026-12-03T00:00+08:00",
+  "last_updated_at": "2026-12-04T02:10+08:00",
   "source_list": [
    "https://www.facebook.com/WanpiWorldZoo/"
   ],
@@ -5707,7 +6456,7 @@
   ],
   "collected_at": "2026-12-03",
   "extra": "67公頃坡地型牧場；滑草、餵乳牛/寵物馬/羊駝/四角羊；鮮乳冰淇淋、鮮乳火鍋；汽車停50元機車30元；可攜帶寵物（需繫繩）",
-  "published_at": "",
+  "published_at": "2025-07-22T18:46+08:00",
   "first_seen_at": "2026-12-03T00:00+08:00",
   "last_updated_at": "2026-12-03T00:00+08:00",
   "source_list": [
@@ -5745,7 +6494,7 @@
   ],
   "collected_at": "2026-12-03",
   "extra": "",
-  "published_at": "",
+  "published_at": "2025-07-22T18:46+08:00",
   "first_seen_at": "2026-12-03T00:00+08:00",
   "last_updated_at": "2026-12-03T00:00+08:00",
   "source_list": [
@@ -5817,7 +6566,7 @@
   ],
   "collected_at": "2026-12-03",
   "extra": "IG台東親子景點8選收錄；詳細票價營業時間待彙整",
-  "published_at": "",
+  "published_at": "2025-07-22T18:46+08:00",
   "first_seen_at": "2026-12-03T00:00+08:00",
   "last_updated_at": "2026-12-03T00:00+08:00",
   "source_list": [
@@ -5855,7 +6604,7 @@
   ],
   "collected_at": "2026-12-03",
   "extra": "",
-  "published_at": "",
+  "published_at": "2026-03-02T12:02+08:00",
   "first_seen_at": "2026-12-03T00:00+08:00",
   "last_updated_at": "2026-12-03T00:00+08:00",
   "source_list": [
@@ -5891,7 +6640,7 @@
   ],
   "collected_at": "2026-12-03",
   "extra": "適合三代同遊；常辦碾米等DIY課程",
-  "published_at": "",
+  "published_at": "2026-02-01T15:02+08:00",
   "first_seen_at": "2026-12-03T00:00+08:00",
   "last_updated_at": "2026-12-03T00:00+08:00",
   "source_list": [
@@ -5965,7 +6714,7 @@
   ],
   "collected_at": "2026-12-03",
   "extra": "一樓標本展示、溫室花園、旋轉彩蝶柱；網友近年評為嘉義市最紅親子景點",
-  "published_at": "",
+  "published_at": "2025-11-14T23:39+08:00",
   "first_seen_at": "2026-12-03T00:00+08:00",
   "last_updated_at": "2026-12-03T00:00+08:00",
   "source_list": [
@@ -6040,7 +6789,7 @@
   ],
   "collected_at": "2026-12-03",
   "extra": "停車場步行約5分鐘到溪邊；溪谷深不見底，網友建議穿溯溪裝備注意安全",
-  "published_at": "",
+  "published_at": "2024-10-14T10:42+08:00",
   "first_seen_at": "2026-12-03T00:00+08:00",
   "last_updated_at": "2026-12-03T00:00+08:00",
   "source_list": [
@@ -6082,6 +6831,43 @@
   "last_updated_at": "2026-12-03T00:00+08:00",
   "source_list": [
    "https://www.google.com/maps/search/?api=1&query=%E9%A3%9B%E8%BA%8D%E7%A9%BA%E4%B8%AD%E5%8D%9A%E7%89%A9%E9%A4%A8"
+  ],
+  "_merged_from": 1
+ },
+ {
+  "id": "ptt-travel-1696215417-dongshi-waterpark",
+  "name": "東石漁港親水公園",
+  "kind": "景點",
+  "sub_type": "公園綠地",
+  "tags": [
+   "免費設施",
+   "嘉義縣東石鄉",
+   "公園綠地",
+   "來源論壇"
+  ],
+  "price": "免費",
+  "location": {
+   "city": "嘉義縣",
+   "district": "東石鄉",
+   "address": "嘉義縣東石鄉東石漁港旁"
+  },
+  "hours": "全天候開放",
+  "phone": "",
+  "comment": "噴水池玩水看表演，顺路吃鮮蚵",
+  "image_url": "https://i.imgur.com/jv5VTCi.jpg",
+  "image_note": "PTT 遊記附圖（大風車地標）",
+  "source_url": "https://www.ptt.cc/bbs/travel/M.1696215417.A.7F8.html",
+  "sources": [
+   "ptt",
+   "forum"
+  ],
+  "extra": "地標大風車好拍；假日有街頭魔術/藝人表演；噴水池分多區不擠、旁有沙坑鞦韆與海水淺灘；夏季日曬強需防曬補水；周邊可吃鮮蚵海鲜",
+  "published_at": "2023-10-02T10:56+08:00",
+  "collected_at": "2026-12-04T02:43+08:00",
+  "first_seen_at": "2026-12-04T02:43+08:00",
+  "last_updated_at": "2026-12-04T02:43+08:00",
+  "source_list": [
+   "https://www.ptt.cc/bbs/travel/M.1696215417.A.7F8.html"
   ],
   "_merged_from": 1
  },
@@ -6265,11 +7051,47 @@
   ],
   "collected_at": "2026-12-03",
   "extra": "基隆市政府規劃；附近有登山步道、涼亭、公廁；用餐建議到七堵火車站附近（網友推薦營養三明治、無刺虱目魚）",
-  "published_at": "",
+  "published_at": "2024-06-12T11:32+08:00",
   "first_seen_at": "2026-12-03T00:00+08:00",
   "last_updated_at": "2026-12-03T00:00+08:00",
   "source_list": [
    "https://m.mobile01.com/topicdetail.php?f=628&t=6973195"
+  ],
+  "_merged_from": 1
+ },
+ {
+  "id": "sanxing-sloth-pet-farm",
+  "name": "三星樹懶餐廳（萌寵農場）",
+  "kind": "景點",
+  "sub_type": "農場體驗",
+  "tags": [
+   "收費設施",
+   "宜蘭縣三星鄉",
+   "農場體驗",
+   "來源Instagram"
+  ],
+  "price": "價格待彙整",
+  "location": {
+   "city": "宜蘭縣",
+   "district": "三星鄉",
+   "address": "宜蘭縣三星鄉萬富七路78號"
+  },
+  "hours": "09:00-18:00",
+  "phone": "",
+  "comment": "水豚泡澡草泥馬，萌寵療癒系",
+  "source_url": "https://www.instagram.com/p/DOvkIPfk3Yt/",
+  "extra": "2025年全新開幕；泰迪羊、草泥馬、水豚、小狐蒙等萌寵互動；園區乾淨、人員親切",
+  "sources": [
+   "instagram"
+  ],
+  "collected_at": "2026-12-04T02:17+08:00",
+  "image_url": "https://image.thum.io/get/width/1200/noanimate/https://www.instagram.com/p/DOvkIPfk3Yt/",
+  "image_note": "thum.io 截圖代理（原為IG貼文頁截圖，帶IG登入彈窗遮罩）；IG原生熱連結易失效，故用代理圖",
+  "published_at": "2025-09-18T20:14+08:00",
+  "first_seen_at": "2026-12-04T02:17+08:00",
+  "last_updated_at": "2026-12-04T02:17+08:00",
+  "source_list": [
+   "https://www.instagram.com/p/DOvkIPfk3Yt/"
   ],
   "_merged_from": 1
  },
@@ -6285,7 +7107,7 @@
    "來源Facebook",
    "來源官方"
   ],
-  "price": "價格待彙整",
+  "price": "全票280元（含牧草一份）、2-4歲60元（2026二手資訊）",
   "location": {
    "city": "宜蘭縣",
    "district": "三星鄉",
@@ -6301,13 +7123,50 @@
    "facebook",
    "official"
   ],
-  "collected_at": "2026-12-03",
+  "collected_at": "2026-12-04T02:10+08:00",
   "extra": "DIY課程線上預約；入園與用餐分開洽詢",
   "published_at": "",
   "first_seen_at": "2026-12-03T00:00+08:00",
-  "last_updated_at": "2026-12-03T00:00+08:00",
+  "last_updated_at": "2026-12-04T02:10+08:00",
   "source_list": [
    "https://www.facebook.com/yilanzhangnice"
+  ],
+  "_merged_from": 1
+ },
+ {
+  "id": "wufengqi-waterfall-jiaoxi",
+  "name": "五峰旗瀑布",
+  "kind": "景點",
+  "sub_type": "自然遊憩",
+  "tags": [
+   "免費設施",
+   "宜蘭縣礁溪鄉",
+   "自然遊憩",
+   "來源部落格"
+  ],
+  "price": "免費",
+  "location": {
+   "city": "宜蘭縣",
+   "district": "礁溪鄉",
+   "address": "宜蘭縣礁溪鄉五峰旗風景特定區（詳細地址待彙整）"
+  },
+  "hours": "待彙整（園區戶外開放）",
+  "phone": "",
+  "comment": "半小時攻頂三層瀑布，下山免費泡腳池",
+  "image_url": "https://pimg.1px.tw/blog/roxfungkimo/post/969123639511497363/969124406175741104.jpg",
+  "image_note": "og:image 取自來源部落格文章",
+  "source_url": "https://roxfungkimo.pixnet.net/blog/posts/969123639511497363",
+  "sources": [
+   "pixnet",
+   "blog"
+  ],
+  "collected_at": "2026-12-04T02:26+08:00",
+  "published_at": "2026-12-03T15:24+08:00",
+  "extra": "步道平緩有護欄、全線樹蔭，適合親子健行；20分鐘可攻頂第一層瀑布；入口處新設免費溫泉泡腳池；好停車",
+  "first_seen_at": "2026-12-04T02:26+08:00",
+  "last_updated_at": "2026-12-04T02:26+08:00",
+  "source_list": [
+   "https://roxfungkimo.pixnet.net/blog/posts/969123639511497363"
   ],
   "_merged_from": 1
  },
@@ -6454,7 +7313,7 @@
    "blog"
   ],
   "collected_at": "2026-12-03",
-  "published_at": "",
+  "published_at": "2025-12-01T22:59+08:00",
   "extra": "小羊、小豬、兔子、天竺鼠近距離餵食；投幣自助飼料；特色「小豬喝奶」；可嚐羊奶飲品與霜淇淋",
   "first_seen_at": "2026-12-03T00:00+08:00",
   "last_updated_at": "2026-12-03T00:00+08:00",
@@ -6567,7 +7426,7 @@
   ],
   "collected_at": "2026-12-03",
   "extra": "水豚、羊駝、狐獴、溜滑梯、小火車；網友適合2-10歲。兩個入口，建議由親子園區進入；離羅東市區近",
-  "published_at": "",
+  "published_at": "2024-08-19T12:15+08:00",
   "first_seen_at": "2026-12-03T00:00+08:00",
   "last_updated_at": "2026-12-03T00:00+08:00",
   "source_list": [
@@ -6641,11 +7500,47 @@
   ],
   "collected_at": "2026-12-03",
   "extra": "入園須事先申請、人數管制；步道幾乎全平路，走完1.5-2小時；有解說牌，機緣可遇野生動物",
-  "published_at": "",
+  "published_at": "2021-12-02T23:52+08:00",
   "first_seen_at": "2026-12-03T00:00+08:00",
   "last_updated_at": "2026-12-03T00:00+08:00",
   "source_list": [
    "https://m.mobile01.com/topicdetail.php?f=628&t=6501949"
+  ],
+  "_merged_from": 1
+ },
+ {
+  "id": "daozhuang-leisure-farm",
+  "name": "稻庄休閒農場",
+  "kind": "景點",
+  "sub_type": "農場體驗",
+  "tags": [
+   "收費設施",
+   "宜蘭縣三星鄉",
+   "農場體驗",
+   "來源Instagram"
+  ],
+  "price": "門票250元/人（4歲以下免費，每票折抵消費50元）",
+  "location": {
+   "city": "宜蘭縣",
+   "district": "三星鄉",
+   "address": "宜蘭縣三星鄉福和路71巷16號"
+  },
+  "hours": "待彙整",
+  "phone": "",
+  "comment": "手划船餵鴨鴨，沙坑彈跳床免費",
+  "source_url": "https://www.instagram.com/p/DGihbqVyfla/",
+  "extra": "電動拖拉機體驗、手划船、沙坑、泡泡、彈跳床、盪鞦韆免費玩；鴨飼料30元大包；室內咖啡廳可抵門票50元；入園道路狹窄請慢行",
+  "sources": [
+   "instagram"
+  ],
+  "collected_at": "2026-12-04T02:17+08:00",
+  "image_url": "https://image.thum.io/get/width/1200/noanimate/https://www.instagram.com/p/DGihbqVyfla/",
+  "image_note": "thum.io 截圖代理（原為IG貼文頁截圖，帶IG登入彈窗遮罩）；IG原生熱連結易失效，故用代理圖",
+  "published_at": "2025-02-26T22:29+08:00",
+  "first_seen_at": "2026-12-04T02:17+08:00",
+  "last_updated_at": "2026-12-04T02:17+08:00",
+  "source_list": [
+   "https://www.instagram.com/p/DGihbqVyfla/"
   ],
   "_merged_from": 1
  },
@@ -6684,6 +7579,44 @@
   "last_updated_at": "2026-12-03T00:00+08:00",
   "source_list": [
    "https://www.facebook.com/YilanAnimalKingdom"
+  ],
+  "_merged_from": 1
+ },
+ {
+  "id": "lanyang-museum",
+  "name": "蘭陽博物館",
+  "kind": "景點",
+  "sub_type": "博物館教育",
+  "tags": [
+   "公家設施",
+   "宜蘭縣頭城鎮",
+   "博物館教育",
+   "來源Google",
+   "來源官方"
+  ],
+  "price": "常設展全票100元；未滿115公分或未滿6歲免費、宜蘭縣學生免費、身障者及1名陪同免費；兒童考古探索廳單場50元",
+  "location": {
+   "city": "宜蘭縣",
+   "district": "頭城鎮",
+   "address": "宜蘭縣頭城鎮文化交流路1號(烏石港旁)"
+  },
+  "hours": "09:00-17:00（16:30停止售票），每週三休館（遇國定假日照常開放），除夕前一日與除夕休館",
+  "phone": "待彙整",
+  "comment": "單面山建築倒映湖水，挖寶廳孩童最愛",
+  "image_url": "",
+  "source_url": "https://travel.yilan.gov.tw/zh-tw/attraction/321",
+  "sources": [
+   "google",
+   "official"
+  ],
+  "collected_at": "2026-12-04T02:10+08:00",
+  "extra": "兒童考古探索廳須穿襪、現場抽號碼牌，每場45分鐘；面對龜山島，親子雨天備案",
+  "published_at": "",
+  "image_note": "",
+  "first_seen_at": "2026-12-04T02:10+08:00",
+  "last_updated_at": "2026-12-04T02:10+08:00",
+  "source_list": [
+   "https://travel.yilan.gov.tw/zh-tw/attraction/321"
   ],
   "_merged_from": 1
  },
@@ -6763,6 +7696,43 @@
   "_merged_from": 1
  },
  {
+  "id": "yaliao-story-house-wujie",
+  "name": "鴨寮故事館",
+  "kind": "景點",
+  "sub_type": "農場體驗",
+  "tags": [
+   "收費設施",
+   "宜蘭縣五結鄉",
+   "農場體驗",
+   "來源部落格"
+  ],
+  "price": "全票100元（可折抵50元消費），100公分以下免費",
+  "location": {
+   "city": "宜蘭縣",
+   "district": "五結鄉",
+   "address": "宜蘭縣五結鄉公園路88號"
+  },
+  "hours": "08:00-17:00（每週四休園）",
+  "phone": "03-9504646",
+  "comment": "百元門票餵鴨抱小鴨，鹹鴨蛋DIY有趣",
+  "image_url": "https://pimg.1px.tw/blog/roxfungkimo/post/960820858941879039/960821110738534307.jpg",
+  "image_note": "og:image 取自來源部落格文章",
+  "source_url": "https://roxfungkimo.pixnet.net/blog/posts/960820858941879039",
+  "sources": [
+   "pixnet",
+   "blog"
+  ],
+  "collected_at": "2026-12-04T02:26+08:00",
+  "published_at": "2026-11-11T17:13+08:00",
+  "extra": "室內展館認識養鴨產業；戶外餵鴨、抱小鴨體驗；撿鴨蛋、紅土鹹鴨蛋與鴨賞披薩DIY；門票折抵區內鴨賞伴手禮",
+  "first_seen_at": "2026-12-04T02:26+08:00",
+  "last_updated_at": "2026-12-04T02:26+08:00",
+  "source_list": [
+   "https://roxfungkimo.pixnet.net/blog/posts/960820858941879039"
+  ],
+  "_merged_from": 1
+ },
+ {
   "id": "news-luyeye-farm-sanxing",
   "name": "鹿爺爺農場",
   "kind": "景點",
@@ -6802,15 +7772,18 @@
   "_merged_from": 1
  },
  {
-  "id": "national-museum-marine-biotechnology-aquarium",
+  "id": "nmmba-aquarium",
   "name": "國立海洋生物博物館",
   "kind": "景點",
-  "sub_type": "動物園水族",
+  "sub_type": "博物館教育",
   "tags": [
    "公家設施",
    "屏東縣車城鄉",
    "動物園水族",
-   "來源官方"
+   "來源官方",
+   "收費設施",
+   "博物館教育",
+   "來源Google"
   ],
   "price": "全票450元、優待票250元、博愛票225元、團體票350元、幼兒團體票150元；115公分以下或未滿6歲（同行家長購票）免費",
   "location": {
@@ -6820,20 +7793,94 @@
   },
   "hours": "平假日09:00-17:00（7-8月暑假至18:00）；每週二休館（遇連假照常開放）",
   "phone": "08-8825678",
-  "comment": "三大展館海底隧道，恆春半島必遊",
+  "comment": "海底隧道白鯨企鵝，夜宿海生館超夯",
   "image_url": "",
-  "source_url": "https://www.nmmba.gov.tw/",
+  "source_url": "https://www.nmmba.gov.tw/cp.aspx?n=A6476B49BA86BBD5",
   "sources": [
-   "official"
+   "official",
+   "google"
   ],
-  "collected_at": "2026-12-03",
-  "extra": "線上下單常有優惠價（全票約420元）；停車場大客車100元、小客車50元、機踏車20元；禁止寵物入館",
+  "collected_at": "2026-12-04T02:10+08:00",
+  "extra": "三大展區：台灣水域、珊瑚王國、世界水域；南高屏滿屏遊等優惠需證件；預約購票頁備註10月起改電子憑證；線上下單常有優惠價（全票約420元）；停車場大客車100元、小客車50元、機踏車20元；禁止寵物入館",
   "published_at": "",
   "image_note": "",
   "first_seen_at": "2026-12-03T00:00+08:00",
-  "last_updated_at": "2026-12-03T00:00+08:00",
+  "last_updated_at": "2026-12-04T02:10+08:00",
   "source_list": [
+   "https://www.nmmba.gov.tw/cp.aspx?n=A6476B49BA86BBD5",
    "https://www.nmmba.gov.tw/"
+  ],
+  "_merged_from": 2
+ },
+ {
+  "id": "kenting-forest-recreation",
+  "name": "墾丁國家森林遊樂區",
+  "kind": "景點",
+  "sub_type": "自然遊憩",
+  "tags": [
+   "公家設施",
+   "屏東縣恆春鎮",
+   "自然遊憩",
+   "來源官方"
+  ],
+  "price": "假日全票150元、非假日優待票100元、半票75元、優待票10元（65歲以上、3-6歲）",
+  "location": {
+   "city": "屏東縣",
+   "district": "恆春鎮",
+   "address": "946 屏東縣恆春鎮墾丁里公園路201號"
+  },
+  "hours": "08:00-17:00",
+  "phone": "(08)8861211",
+  "comment": "高位珊瑚礁林與溶洞，秋冬候鳥觀賞",
+  "image_url": "https://www.forest.gov.tw/Attachments/ArticlePicture/10000177/Img/250b14493c9e47cfbf265919fd73ec8f.jpg",
+  "image_note": "農業部林業及自然保育署官網代表圖",
+  "source_url": "https://www.forest.gov.tw/0000177",
+  "sources": [
+   "official"
+  ],
+  "collected_at": "2026-12-04T02:35+08:00",
+  "published_at": "",
+  "extra": "距墾丁大街10分鐘；銀龍洞、石筍寶穴溶洞景觀",
+  "first_seen_at": "2026-12-04T02:35+08:00",
+  "last_updated_at": "2026-12-04T02:35+08:00",
+  "source_list": [
+   "https://www.forest.gov.tw/0000177"
+  ],
+  "_merged_from": 1
+ },
+ {
+  "id": "jiuru-baloo-park",
+  "name": "屏北共融遊戲場（九如巴轆公園）",
+  "kind": "景點",
+  "sub_type": "公園綠地",
+  "tags": [
+   "免費設施",
+   "屏東縣九如鄉",
+   "公園綠地",
+   "來源Instagram"
+  ],
+  "price": "免費",
+  "location": {
+   "city": "屏東縣",
+   "district": "九如鄉",
+   "address": "屏東縣九如鄉九如路二段426號"
+  },
+  "hours": "24小時開放",
+  "phone": "",
+  "comment": "菸葉意象遊戲塔，檸檬主題區",
+  "source_url": "https://www.instagram.com/reel/DTnREqtCWni/",
+  "extra": "5.14公頃；三層樓共融遊戲塔、檸檬產業主題小小孩區、水池綠地步道；輪椅嬰兒車友善，有停車場與乾淨廁所；2026/1/17開幕",
+  "sources": [
+   "instagram"
+  ],
+  "collected_at": "2026-12-04T02:17+08:00",
+  "image_url": "https://image.thum.io/get/width/1200/noanimate/https://www.instagram.com/reel/DTnREqtCWni/",
+  "image_note": "thum.io 截圖代理（原為IG貼文頁截圖，帶IG登入彈窗遮罩）；IG原生熱連結易失效，故用代理圖",
+  "published_at": "2026-01-17T21:30+08:00",
+  "first_seen_at": "2026-12-04T02:17+08:00",
+  "last_updated_at": "2026-12-04T02:17+08:00",
+  "source_list": [
+   "https://www.instagram.com/reel/DTnREqtCWni/"
   ],
   "_merged_from": 1
  },
@@ -6865,7 +7912,7 @@
   ],
   "collected_at": "2026-12-03",
   "extra": "IG帳號@cunuq889889",
-  "published_at": "",
+  "published_at": "2025-02-27T18:10+08:00",
   "first_seen_at": "2026-12-03T00:00+08:00",
   "last_updated_at": "2026-12-03T00:00+08:00",
   "source_list": [
@@ -6984,6 +8031,188 @@
   "_merged_from": 1
  },
  {
+  "id": "shuangliu-forest-recreation",
+  "name": "雙流國家森林遊樂區",
+  "kind": "景點",
+  "sub_type": "自然遊憩",
+  "tags": [
+   "公家設施",
+   "屏東縣獅子鄉",
+   "自然遊憩",
+   "來源官方"
+  ],
+  "price": "假日全票100元、非假日優待票80元、半票50元、優待票10元（65歲以上、3-6歲）",
+  "location": {
+   "city": "屏東縣",
+   "district": "獅子鄉",
+   "address": "943 屏東縣獅子鄉丹路村丹路二巷23號"
+  },
+  "hours": "08:00-17:00",
+  "phone": "(08)8701393",
+  "comment": "白榕一樹成林，雙流瀑布負離子森林",
+  "image_url": "https://www.forest.gov.tw/Attachments/ArticlePicture/10000178/Img/e4945736ddb0429b85fe0bfa8850cc80.jpg",
+  "image_note": "農業部林業及自然保育署官網代表圖",
+  "source_url": "https://www.forest.gov.tw/0000178",
+  "sources": [
+   "official"
+  ],
+  "collected_at": "2026-12-04T02:35+08:00",
+  "published_at": "",
+  "extra": "",
+  "first_seen_at": "2026-12-04T02:35+08:00",
+  "last_updated_at": "2026-12-04T02:35+08:00",
+  "source_list": [
+   "https://www.forest.gov.tw/0000178"
+  ],
+  "_merged_from": 1
+ },
+ {
+  "id": "timingjump-glass-museum",
+  "name": "台明將台灣玻璃館",
+  "kind": "景點",
+  "sub_type": "博物館教育",
+  "tags": [
+   "免費設施",
+   "彰化縣鹿港鎮",
+   "博物館教育",
+   "來源Google",
+   "來源官方"
+  ],
+  "price": "免費入館；黃金隧道體驗約199元、DIY彩繪玻璃等手作現場報名另計",
+  "location": {
+   "city": "彰化縣",
+   "district": "鹿港鎮",
+   "address": "彰化縣鹿港鎮鹿工南四路30號(彰濱工業區)"
+  },
+  "hours": "4-10月：周一二三五08:00-18:00、三四08:00-17:00、假日08:00-18:30；11-3月：周一二三五08:00-17:30、三四08:00-17:00、假日08:00-18:00；玻璃媽祖廟平日08:00-20:00、假日08:00-21:00",
+  "phone": "04-7811299",
+  "comment": "玻璃媽祖廟黃金隧道，免費親子科普",
+  "image_url": "",
+  "source_url": "https://www.timingjump.com.tw/opening-attention",
+  "sources": [
+   "google",
+   "official"
+  ],
+  "collected_at": "2026-12-04T02:10+08:00",
+  "extra": "20人以上團體3日前線上預約；2F資訊館與導覽暫停中；館內禁飲食、寵；台灣好行6936A直達",
+  "published_at": "",
+  "image_note": "",
+  "first_seen_at": "2026-12-04T02:10+08:00",
+  "last_updated_at": "2026-12-04T02:10+08:00",
+  "source_list": [
+   "https://www.timingjump.com.tw/opening-attention"
+  ],
+  "_merged_from": 1
+ },
+ {
+  "id": "yogurt-cookie-academy-xianxi",
+  "name": "台灣優格餅乾學院",
+  "kind": "景點",
+  "sub_type": "博物館教育",
+  "tags": [
+   "免費設施",
+   "彰化縣線西鄉",
+   "博物館教育",
+   "來源YouTube"
+  ],
+  "price": "免費入場（餅乾DIY另計）",
+  "location": {
+   "city": "彰化縣",
+   "district": "線西鄉",
+   "address": "彰化縣線西鄉頂犁村草豐路501巷5號"
+  },
+  "hours": "待彙整",
+  "phone": "待彙整",
+  "comment": "免門票咖啡餅乾試吃DIY",
+  "image_url": "https://i.ytimg.com/vi/IePIe0E9ObY/hqdefault.jpg",
+  "image_note": "YouTube 影片縮圖（六一遛阿寬）",
+  "source_url": "https://www.youtube.com/watch?v=IePIe0E9ObY",
+  "sources": [
+   "youtube"
+  ],
+  "collected_at": "2026-12-04T02:43+08:00",
+  "extra": "稱台版霍格華茲；現泡咖啡免費、10種以上餅乾試吃、餅乾DIY｜影片發布 2026-05-27｜頻道：六一遛阿寬",
+  "published_at": "2026-05-27T21:15+08:00",
+  "first_seen_at": "2026-12-04T02:43+08:00",
+  "last_updated_at": "2026-12-04T02:43+08:00",
+  "source_list": [
+   "https://www.youtube.com/watch?v=IePIe0E9ObY"
+  ],
+  "_merged_from": 1
+ },
+ {
+  "id": "taiwan-gubo-pitou",
+  "name": "台灣穀堡（爆米香觀光工廠）",
+  "kind": "景點",
+  "sub_type": "博物館教育",
+  "tags": [
+   "免費設施",
+   "彰化縣埤頭鄉",
+   "博物館教育",
+   "來源YouTube"
+  ],
+  "price": "免費入場（點心飲品吃到飽）",
+  "location": {
+   "city": "彰化縣",
+   "district": "埤頭鄉",
+   "address": "彰化縣埤頭鄉彰水路二段526號"
+  },
+  "hours": "待彙整",
+  "phone": "待彙整",
+  "comment": "免門票DIY爆米香超好玩",
+  "image_url": "https://i.ytimg.com/vi/ALSr6GYQnl0/hqdefault.jpg",
+  "image_note": "YouTube 影片縮圖（六一遛阿寬）",
+  "source_url": "https://www.youtube.com/watch?v=ALSr6GYQnl0",
+  "sources": [
+   "youtube"
+  ],
+  "collected_at": "2026-12-04T02:43+08:00",
+  "extra": "爆米香DIY、點心飲品吃到飽；邊玩邊聽故事｜影片發布 2026-04-05｜頻道：六一遛阿寬",
+  "published_at": "2026-04-05T21:15+08:00",
+  "first_seen_at": "2026-12-04T02:43+08:00",
+  "last_updated_at": "2026-12-04T02:43+08:00",
+  "source_list": [
+   "https://www.youtube.com/watch?v=ALSr6GYQnl0"
+  ],
+  "_merged_from": 1
+ },
+ {
+  "id": "riyue-shanjing-farm",
+  "name": "日月山景休閒農場",
+  "kind": "景點",
+  "sub_type": "農場體驗",
+  "tags": [
+   "免費設施",
+   "彰化縣彰化市",
+   "農場體驗",
+   "來源Instagram"
+  ],
+  "price": "免費",
+  "location": {
+   "city": "彰化縣",
+   "district": "彰化市",
+   "address": "彰化縣彰化市石牌里水月台路218號"
+  },
+  "hours": "平日 09:00-17:00／假日 07:00-20:00",
+  "phone": "04-7370949",
+  "comment": "免門票餵牛羊，銅板價親動物",
+  "source_url": "https://www.instagram.com/p/DY7H1XlGY5m/",
+  "extra": "老字號乳牛牧場轉型；小羊乳牛互動、草地溜滑梯、小火車、免費停車場；小黑蚊多須防蚊",
+  "sources": [
+   "instagram"
+  ],
+  "collected_at": "2026-12-04T02:17+08:00",
+  "image_url": "https://image.thum.io/get/width/1200/noanimate/https://www.instagram.com/p/DY7H1XlGY5m/",
+  "image_note": "thum.io 截圖代理（原為IG貼文頁截圖，帶IG登入彈窗遮罩）；IG原生熱連結易失效，故用代理圖",
+  "published_at": "2026-05-29T21:11+08:00",
+  "first_seen_at": "2026-12-04T02:17+08:00",
+  "last_updated_at": "2026-12-04T02:17+08:00",
+  "source_list": [
+   "https://www.instagram.com/p/DY7H1XlGY5m/"
+  ],
+  "_merged_from": 1
+ },
+ {
   "id": "lenongfa-mulberry-farm",
   "name": "樂農發休閒農場",
   "kind": "景點",
@@ -7011,7 +8240,7 @@
   ],
   "collected_at": "2026-12-03",
   "extra": "",
-  "published_at": "",
+  "published_at": "2025-04-05T09:20+08:00",
   "first_seen_at": "2026-12-03T00:00+08:00",
   "last_updated_at": "2026-12-03T00:00+08:00",
   "source_list": [
@@ -7020,7 +8249,7 @@
   "_merged_from": 1
  },
  {
-  "id": "zhengshi-farm-beidou",
+  "id": "ptt-taichungbun-1714832180-jhengshih-farm",
   "name": "正實親子農場",
   "kind": "景點",
   "sub_type": "農場體驗",
@@ -7028,32 +8257,36 @@
    "收費設施",
    "彰化縣北斗鎮",
    "農場體驗",
-   "來源YouTube"
+   "來源YouTube",
+   "來源論壇"
   ],
-  "price": "需購門票（金額待彙整）",
+  "price": "3歲以上門票100元；3歲以下免費；身障者及陪同5元",
   "location": {
    "city": "彰化縣",
    "district": "北斗鎮",
-   "address": "彰化縣北斗鎮（詳細地址待彙整）"
+   "address": "彰化縣北斗鎮斗苑路二段770巷86號"
   },
-  "hours": "待彙整",
-  "phone": "待彙整",
+  "hours": "週一至週五 10:00-17:00；週六日 09:00-18:00",
+  "phone": "",
   "comment": "門票內餵動物玩設施不另收費",
   "image_url": "https://i.ytimg.com/vi/inbXmdfpn8U/hqdefault.jpg",
   "image_note": "YouTube 影片縮圖（sun婕希）",
-  "source_url": "https://www.youtube.com/watch?v=inbXmdfpn8U",
+  "source_url": "https://www.ptt.cc/bbs/TaichungBun/M.1714832180.A.D9B.html",
   "sources": [
-   "youtube"
+   "youtube",
+   "ptt",
+   "forum"
   ],
-  "collected_at": "2026-12-03",
-  "extra": "附設停車場；餵食與遊樂設施含於門票｜影片發布 2026-07-24｜頻道：sun婕希",
-  "published_at": "2026-07-24T20:13+08:00",
+  "extra": "神秘客評比文（中部4農場）：特色自撿雞蛋一盒10顆；鴨鵝鴕鳥烏龜梅花鹿鼠兔可餵食；假日魔術/街頭藝人/卡通人偶互動；氣墊城堡與水池有員工照看；地板清理勤異味輕；附停車場；附設停車場；餵食與遊樂設施含於門票｜影片發布 2026-07-24｜頻道：sun婕希",
+  "published_at": "2024-05-04T22:16+08:00",
+  "collected_at": "2026-12-04T02:43+08:00",
   "first_seen_at": "2026-12-03T00:00+08:00",
-  "last_updated_at": "2026-12-03T00:00+08:00",
+  "last_updated_at": "2026-12-04T02:43+08:00",
   "source_list": [
+   "https://www.ptt.cc/bbs/TaichungBun/M.1714832180.A.D9B.html",
    "https://www.youtube.com/watch?v=inbXmdfpn8U"
   ],
-  "_merged_from": 1
+  "_merged_from": 2
  },
  {
   "id": "tianzhong-kiln-park-changhua",
@@ -7093,6 +8326,42 @@
   "_merged_from": 1
  },
  {
+  "id": "baiguoshan-exploration-park",
+  "name": "百果山探索樂園",
+  "kind": "景點",
+  "sub_type": "遊樂園",
+  "tags": [
+   "收費設施",
+   "彰化縣員林市",
+   "遊樂園",
+   "來源Facebook"
+  ],
+  "price": "入園券100元/人（100cm以下幼童及身障者免費）；12項設施單項計費，如叢林探險車200元、彩虹滑道150元無限玩",
+  "location": {
+   "city": "彰化縣",
+   "district": "員林市",
+   "address": "出水巷12-36號"
+  },
+  "hours": "週一至週二、週四至週五 10:00-18:00（最後入園16:30）；週六至週日 10:00-20:30（最後入園19:30）；2026/10/1起每週三例行維修休園",
+  "phone": "+886-4-8369411",
+  "comment": "恐龍主題樂園設施煥新回歸",
+  "image_url": "",
+  "image_note": "圖片待彙整",
+  "source_url": "https://www.facebook.com/51061BAIGUOSHAN/",
+  "sources": [
+   "facebook"
+  ],
+  "collected_at": "2026-12-04T02:10+08:00",
+  "published_at": "",
+  "extra": "2026年升級2.0改版；對面附免費停車場（車位有限）；園區為山坡地形",
+  "first_seen_at": "2026-12-04T02:10+08:00",
+  "last_updated_at": "2026-12-04T02:10+08:00",
+  "source_list": [
+   "https://www.facebook.com/51061BAIGUOSHAN/"
+  ],
+  "_merged_from": 1
+ },
+ {
   "id": "baiguoshan-slide",
   "name": "百果山溜滑梯",
   "kind": "景點",
@@ -7120,7 +8389,7 @@
   ],
   "collected_at": "2026-12-03",
   "extra": "",
-  "published_at": "",
+  "published_at": "2025-04-29T17:40+08:00",
   "first_seen_at": "2026-12-03T00:00+08:00",
   "last_updated_at": "2026-12-03T00:00+08:00",
   "source_list": [
@@ -7202,6 +8471,43 @@
   "_merged_from": 1
  },
  {
+  "id": "xinbei-christmas-city-banqiao",
+  "name": "2026新北歡樂耶誕城",
+  "kind": "景點",
+  "sub_type": "光影燈光活動",
+  "tags": [
+   "免費設施",
+   "新北市板橋區",
+   "光影燈光活動",
+   "來源部落格"
+  ],
+  "price": "免費",
+  "location": {
+   "city": "新北市",
+   "district": "板橋區",
+   "address": "新北市板橋區市民廣場（板橋車站周邊四大燈區）"
+  },
+  "hours": "2026/11/13-12/27 每晚17:30-23:00亮燈",
+  "phone": "",
+  "comment": "卡娜赫拉燈海免費拍，遊樂設施免錢",
+  "image_url": "https://pimg.1px.tw/blog/gn0930150655/post/963440796995108634/963440851529448956.jpg",
+  "image_note": "og:image 取自來源部落格文章",
+  "source_url": "https://gn0930150655.pixnet.net/blog/posts/963440796995108634",
+  "sources": [
+   "pixnet",
+   "blog"
+  ],
+  "collected_at": "2026-12-04T02:26+08:00",
+  "published_at": "2026-11-18T20:02+08:00",
+  "extra": "卡娜赫拉P助與粉紅兔兔主題造景；四大燈區、紀念章收集；廣場遊樂設施免費玩；15:00後周邊交通管制；可順遊府中廣場與萬坪公園",
+  "first_seen_at": "2026-12-04T02:26+08:00",
+  "last_updated_at": "2026-12-04T02:26+08:00",
+  "source_list": [
+   "https://gn0930150655.pixnet.net/blog/posts/963440796995108634"
+  ],
+  "_merged_from": 1
+ },
+ {
   "id": "jiufen-old-street",
   "name": "九份老街",
   "kind": "景點",
@@ -7254,7 +8560,7 @@
    "district": "烏來區",
    "address": "新北市烏來區忠治里"
   },
-  "hours": "07:00-17:00（09:00後開放，依公告）",
+  "hours": "非假日 08:00-17:00、例假日 07:00-17:00（除夕休園一日）",
   "phone": "02-26617085",
   "comment": "親水步道雲峰瀑布，烏來溫泉串遊",
   "image_url": "",
@@ -7262,14 +8568,51 @@
   "sources": [
    "official"
   ],
-  "collected_at": "2026-12-03",
+  "collected_at": "2026-12-04T02:35+08:00",
   "extra": "免費預約制時期以官網公告為準；原住民身分免票依規定",
   "published_at": "",
   "image_note": "",
   "first_seen_at": "2026-12-03T00:00+08:00",
-  "last_updated_at": "2026-12-03T00:00+08:00",
+  "last_updated_at": "2026-12-04T02:35+08:00",
   "source_list": [
    "https://nd.forest.gov.tw/"
+  ],
+  "_merged_from": 1
+ },
+ {
+  "id": "shifen-waterfall-pingxi",
+  "name": "十分瀑布公園",
+  "kind": "景點",
+  "sub_type": "自然遊憩",
+  "tags": [
+   "免費設施",
+   "新北市平溪區",
+   "自然遊憩",
+   "來源部落格"
+  ],
+  "price": "免費",
+  "location": {
+   "city": "新北市",
+   "district": "平溪區",
+   "address": "新北市平溪區乾坑路10號"
+  },
+  "hours": "非夏令 09:00-17:00（16:30最後入園）；夏令（6-9月）09:00-18:00（17:30最後入園）",
+  "phone": "",
+  "comment": "台版尼加拉瓜瀑布，平溪線火車同框",
+  "image_url": "https://pimg.1px.tw/blog/roxfungkimo/post/954592572138074124/954592664572149274.jpg",
+  "image_note": "og:image 取自來源部落格文章",
+  "source_url": "https://roxfungkimo.pixnet.net/blog/posts/954592572138074124",
+  "sources": [
+   "pixnet",
+   "blog"
+  ],
+  "collected_at": "2026-12-04T02:26+08:00",
+  "published_at": "2026-10-25T01:51+08:00",
+  "extra": "全台最寬簾幕式瀑布；步道平緩單程15-20分鐘適合全家；含眼鏡洞瀑布、觀瀑吊橋；台鐵平溪線十分站步行20-30分鐘或795台灣好行可達",
+  "first_seen_at": "2026-12-04T02:26+08:00",
+  "last_updated_at": "2026-12-04T02:26+08:00",
+  "source_list": [
+   "https://roxfungkimo.pixnet.net/blog/posts/954592572138074124"
   ],
   "_merged_from": 1
  },
@@ -7308,6 +8651,43 @@
   "last_updated_at": "2026-12-03T00:00+08:00",
   "source_list": [
    "https://klook.com/zh-TW/blog/taiwan-family-attractions"
+  ],
+  "_merged_from": 1
+ },
+ {
+  "id": "tamsui-family-daytrip-roundup",
+  "name": "淡水親子一日遊彙整（小資爸親子旅行團）",
+  "kind": "景點",
+  "sub_type": "公園綠地",
+  "tags": [
+   "免費設施",
+   "新北市淡水區",
+   "公園綠地",
+   "來源部落格"
+  ],
+  "price": "多數免費（紅毛城另購票）",
+  "location": {
+   "city": "新北市",
+   "district": "淡水區",
+   "address": "新北市淡水區（漁人碼頭、輕軌沿線多景點彙整）"
+  },
+  "hours": "各景點時間不同，詳見來源文章",
+  "phone": "",
+  "comment": "輕軌玩透淡水，幾米公園防灾館打包",
+  "image_url": "https://pimg.1px.tw/siaozi88/1633841543-1642063085-g.jpg",
+  "image_note": "og:image 取自來源部落格文章",
+  "source_url": "https://siaozi88.pixnet.net/blog/posts/17343765887",
+  "sources": [
+   "pixnet",
+   "blog"
+  ],
+  "collected_at": "2026-12-04T02:26+08:00",
+  "published_at": "2026-03-15T00:00+08:00",
+  "extra": "收錄漁人碼頭幾米溜溜帽遊樂場、公23輕軌公園、消防局防災宣導主題館、紅樹林生態步道、觀潮廣場舢舨船共融遊戲場、溪畔公園磨石子滑梯、公八公園、紅毛城、一滴水紀念館等",
+  "first_seen_at": "2026-12-04T02:26+08:00",
+  "last_updated_at": "2026-12-04T02:26+08:00",
+  "source_list": [
+   "https://siaozi88.pixnet.net/blog/posts/17343765887"
   ],
   "_merged_from": 1
  },
@@ -7364,7 +8744,7 @@
    "district": "三峽區",
    "address": "新北市三峽區長福里"
   },
-  "hours": "07:00-17:00",
+  "hours": "非假日 08:00-17:00、假日 07:00-17:00（除夕休園一日，遊客中心週二休館）",
   "phone": "02-26794717",
   "comment": "瀑布森林步道，北部賞銀杏小確幸",
   "image_url": "",
@@ -7372,14 +8752,50 @@
   "sources": [
    "official"
   ],
-  "collected_at": "2026-12-03",
+  "collected_at": "2026-12-04T02:35+08:00",
   "extra": "12月楓紅季；與東眼山有健行步道相通",
   "published_at": "",
   "image_note": "",
   "first_seen_at": "2026-12-03T00:00+08:00",
-  "last_updated_at": "2026-12-03T00:00+08:00",
+  "last_updated_at": "2026-12-04T02:35+08:00",
   "source_list": [
    "https://myl.forest.gov.tw/"
+  ],
+  "_merged_from": 1
+ },
+ {
+  "id": "fulian-elem-maobay",
+  "name": "福連國小（卯澳灣天然海水池）",
+  "kind": "景點",
+  "sub_type": "玩水戲水",
+  "tags": [
+   "免費設施",
+   "新北市貢寮區",
+   "玩水戲水",
+   "來源Instagram"
+  ],
+  "price": "免費",
+  "location": {
+   "city": "新北市",
+   "district": "貢寮區",
+   "address": "新北市貢寮區福連街1號"
+  },
+  "hours": "戶外開放；戲水建議滿潮前後1-2小時",
+  "phone": "",
+  "comment": "清澈天然海水池，浮潛秘境",
+  "source_url": "https://www.instagram.com/p/DbcSeLOJV-6/",
+  "extra": "全臺最東邊海洋系小學旁天然海水池；無救生員、礁岩濕滑須穿防滑鞋；自備面鏡蛙鞋；沖洗可至旁邊澳礁咖啡消費借用；順遊卯澳漁港彩虹階梯、石頭屋",
+  "sources": [
+   "instagram"
+  ],
+  "collected_at": "2026-12-04T02:17+08:00",
+  "image_url": "https://image.thum.io/get/width/1200/noanimate/https://www.instagram.com/p/DbcSeLOJV-6/",
+  "image_note": "thum.io 截圖代理（原為IG貼文頁截圖，帶IG登入彈窗遮罩）；IG原生熱連結易失效，故用代理圖",
+  "published_at": "2026-07-31T11:22+08:00",
+  "first_seen_at": "2026-12-04T02:17+08:00",
+  "last_updated_at": "2026-12-04T02:17+08:00",
+  "source_list": [
+   "https://www.instagram.com/p/DbcSeLOJV-6/"
   ],
   "_merged_from": 1
  },
@@ -7485,11 +8901,11 @@
    "ptt",
    "forum"
   ],
-  "collected_at": "2026-12-03",
-  "extra": "PTT分享：台北開車15-20分鐘，園區不大規劃可愛、小孩走路不累；水豚可近距離餵食撫摸；老鷹展示非常駐、碰運氣",
+  "collected_at": "2026-12-04T02:43+08:00",
+  "extra": "PTT分享：台北開車15-20分鐘，園區不大規劃可愛、小孩走路不累；水豚可近距離餵食撫摸；老鷹展示非常駐、碰運氣；2025/07網友實測：水豚羊駝可親撫、教育互動佳；警告夏季戶外很熱；另有網友噓『之前去環境很糟糕』意見分歧",
   "published_at": "2025-06-18T14:52+08:00",
   "first_seen_at": "2026-12-03T00:00+08:00",
-  "last_updated_at": "2026-12-03T00:00+08:00",
+  "last_updated_at": "2026-12-04T02:43+08:00",
   "source_list": [
    "https://pttfoodtravel.com/travel/1eKc8e_m"
   ],
@@ -7770,7 +9186,7 @@
    "來源Facebook",
    "來源官方"
   ],
-  "price": "價格待彙整",
+  "price": "線上電子票單人799元起（Klook/KKday同價，活動最低699元）；現場成人全票1400元",
   "location": {
    "city": "新竹縣",
    "district": "關西鎮",
@@ -7785,12 +9201,12 @@
    "facebook",
    "official"
   ],
-  "collected_at": "2026-12-03",
+  "collected_at": "2026-12-04T02:10+08:00",
   "published_at": "",
   "phone": "",
   "extra": "",
   "first_seen_at": "2026-12-03T00:00+08:00",
-  "last_updated_at": "2026-12-03T00:00+08:00",
+  "last_updated_at": "2026-12-04T02:10+08:00",
   "source_list": [
    "https://www.facebook.com/leofoovillage"
   ],
@@ -7825,11 +9241,49 @@
   ],
   "collected_at": "2026-12-03",
   "extra": "網友真實評價：設施略顯老舊、聲光不如新樂園，但科學教育主題+四季室內滑雪場（-3~-8℃需保暖）獨特；園內有露營車住宿；哺集乳室、換尿布台、推車動線友善",
-  "published_at": "",
+  "published_at": "2025-10-08T12:10+08:00",
   "first_seen_at": "2026-12-03T00:00+08:00",
   "last_updated_at": "2026-12-03T00:00+08:00",
   "source_list": [
    "https://www.mobile01.com/topicdetail.php?f=193&t=7178867"
+  ],
+  "_merged_from": 1
+ },
+ {
+  "id": "ibon-xiaodingdang-science-park",
+  "name": "小叮噹科學主題樂園全票",
+  "kind": "景點",
+  "sub_type": "遊樂園",
+  "tags": [
+   "收費設施",
+   "新竹縣新豐鄉",
+   "遊樂園",
+   "來源票務平台",
+   "來源官方"
+  ],
+  "price": "ibon全票329元（兌換使用至2027-03-11）",
+  "location": {
+   "city": "新竹縣",
+   "district": "新豐鄉",
+   "address": "新竹縣新豐鄉康和路199號"
+  },
+  "hours": "平日 09:30-17:00；假日及連假 09:00-17:00（售票至16:30）",
+  "phone": "03-5578610",
+  "comment": "一票到底含滑雪場，科學遊戲",
+  "image_url": "",
+  "source_url": "https://tour.ibon.com.tw/event/65a88b11b644cd10b4ba47fc",
+  "sources": [
+   "official",
+   "platform"
+  ],
+  "collected_at": "2026-12-04T02:25+08:00",
+  "extra": "滑雪圈體驗需身高130公分以上；雪場每日12:00-12:30保養",
+  "published_at": "",
+  "image_note": "",
+  "first_seen_at": "2026-12-04T02:25+08:00",
+  "last_updated_at": "2026-12-04T02:25+08:00",
+  "source_list": [
+   "https://tour.ibon.com.tw/event/65a88b11b644cd10b4ba47fc"
   ],
   "_merged_from": 1
  },
@@ -7955,13 +9409,13 @@
    "來源Facebook",
    "來源官方"
   ],
-  "price": "價格待彙整",
+  "price": "成人600元、學生430元、孩童270元、博愛票270元；未滿4歲有家長陪同免費",
   "location": {
    "city": "桃園市",
    "district": "中壢區",
    "address": "高鐵路19號（桃園高鐵站旁）"
   },
-  "hours": "待彙整",
+  "hours": "週日至週五 10:00-18:00；週六及國定假日 10:00-20:00（閉館前1小時停止入場）",
   "comment": "日本都會型水族五感體驗",
   "image_url": "",
   "image_note": "圖片待彙整",
@@ -7970,19 +9424,19 @@
    "facebook",
    "official"
   ],
-  "collected_at": "2026-12-03",
+  "collected_at": "2026-12-04T02:10+08:00",
   "published_at": "",
   "phone": "",
   "extra": "",
   "first_seen_at": "2026-12-03T00:00+08:00",
-  "last_updated_at": "2026-12-03T00:00+08:00",
+  "last_updated_at": "2026-12-04T02:10+08:00",
   "source_list": [
    "https://www.facebook.com/Xparkaquarium/"
   ],
   "_merged_from": 1
  },
  {
-  "id": "xpark-zhongli",
+  "id": "xpark-zhongli-2",
   "name": "Xpark水生公園",
   "kind": "景點",
   "sub_type": "動物園水族",
@@ -8045,7 +9499,7 @@
   ],
   "collected_at": "2026-12-03",
   "extra": "路邊停車",
-  "published_at": "",
+  "published_at": "2026-03-21T09:32+08:00",
   "first_seen_at": "2026-12-03T00:00+08:00",
   "last_updated_at": "2026-12-03T00:00+08:00",
   "source_list": [
@@ -8055,37 +9509,39 @@
  },
  {
   "id": "biaosu-culture-hall-guishan",
-  "name": "台塑企業文化館",
+  "name": "台塑企業文物館",
   "kind": "景點",
   "sub_type": "科教場館",
   "tags": [
    "免費設施",
    "桃園市桃園市",
    "科教場館",
-   "來源部落格"
+   "來源部落格",
+   "桃園市龜山區"
   ],
   "price": "免費（免費停車）",
   "location": {
    "city": "桃園市",
-   "district": "桃園市",
-   "address": "桃園市台塑企業文化館（七層樓展館，詳細地址見來源文章）"
+   "district": "龜山區",
+   "address": "桃園市龜山區文化一路259號（長庚大學校內）"
   },
-  "hours": "待彙整（週末B1播動畫）",
+  "hours": "週二至週日 09:00-17:00（16:30後謝絕入館，週一休館）",
   "comment": "七層樓免費互動體驗，開卡車超真實",
-  "source_url": "https://mumu416.pixnet.net/blog/categories/16001943788",
+  "source_url": "https://roxfungkimo.pixnet.net/blog/posts/9577759384",
   "sources": [
    "pixnet",
    "blog"
   ],
-  "collected_at": "2026-12-03",
-  "extra": "互動設施：模擬開大卡車、小型車、體感遊戲『海洋之心保衛戰』；週末B1播動畫；晴雨皆宜",
-  "image_url": "https://s3.1px.tw/blog/common/avatar/blog_cover_light.jpg",
+  "collected_at": "2026-12-04T02:26+08:00",
+  "extra": "互動設施：模擬開大卡車、小型車、體感遊戲『海洋之心保衛戰』；週末B1播動畫；晴雨皆宜；官方名稱台塑企業文物館，週末B1放映守護海洋影片",
+  "image_url": "https://live.staticflickr.com/65535/54502762928_0631a20bd1_z.jpg",
   "image_note": "og:image 取自來源部落格文章",
-  "published_at": "",
-  "phone": "",
+  "published_at": "2025-05-09T16:26+08:00",
+  "phone": "(03) 211-8800 #3391",
   "first_seen_at": "2026-12-03T00:00+08:00",
-  "last_updated_at": "2026-12-03T00:00+08:00",
+  "last_updated_at": "2026-12-04T02:26+08:00",
   "source_list": [
+   "https://roxfungkimo.pixnet.net/blog/posts/9577759384",
    "https://mumu416.pixnet.net/blog/categories/16001943788"
   ],
   "_merged_from": 1
@@ -8137,36 +9593,76 @@
    "農場體驗",
    "來源Facebook",
    "來源官方",
-   "來源論壇"
+   "來源論壇",
+   "來源YouTube"
   ],
-  "price": "價格待彙整",
+  "price": "成人票300元／學生票280元／兒童票200元（含抵用券；90公分以下免費，依官網公告）",
   "location": {
    "city": "桃園市",
    "district": "楊梅區",
-   "address": "桃園市楊梅區幼獅路一段521號"
+   "address": "桃園市楊梅區高榮里幼獅路一段439號"
   },
-  "hours": "待彙整",
+  "hours": "平日 09:00-17:00；假日 08:30-17:00",
   "phone": "+886-3-4644132",
   "comment": "水豚超大隻，牛仔趕羊秀別錯",
-  "image_url": "",
-  "image_note": "圖片待彙整",
+  "image_url": "https://i.ytimg.com/vi/jyvJez8POmU/hqdefault.jpg",
+  "image_note": "YouTube 影片縮圖（恩恩老師EanTV）",
   "source_url": "https://www.facebook.com/pushinranch",
   "sources": [
    "facebook",
    "official",
    "ptt",
-   "forum"
+   "forum",
+   "youtube"
   ],
-  "collected_at": "2026-12-03",
-  "extra": "粉專公告2026/2/23起暫停營業，出發前請上官網確認；PTT遊記：暖暮萌萌村有梅花鹿、羊駝、水豚、浣熊、耳廓狐；牛仔趕羊秀、小豬運動會、手工榨乳每天定時演出；網友提醒中午停車場客滿務必提早出門",
+  "collected_at": "2026-12-04T02:43+08:00",
+  "extra": "2026/2/23起休園重整，三立集團規劃轉型影視文創園區，重啟時間未公告；PTT遊記：暖暮萌萌村有梅花鹿、羊駝、水豚、浣熊、耳廓狐；牛仔趕羊秀、小豬運動會、手工榨乳每天定時演出；網友提醒中午停車場客滿務必提早出門；2024/03網友持續遊記：水豚家族人氣不減、餵食需另購牧草，牛仔趕羊/賽金豬/手工榨乳秀持續，園區經營正常；親子飯店開箱Ep.17：牧場＋牛仔星村露營；近距離看動物、萌萌村水豚｜影片發布 2025-12-12｜頻道：恩恩老師EanTV；粉專公告2026/2/23起暫停營業，出發前請上官網確認",
   "published_at": "2020-09-17T13:59+08:00",
   "first_seen_at": "2026-12-03T00:00+08:00",
-  "last_updated_at": "2026-12-03T00:00+08:00",
+  "last_updated_at": "2026-12-04T02:43+08:00",
   "source_list": [
    "https://www.facebook.com/pushinranch",
-   "https://ptttaiwan.com/Taoyuan/1VOlj82n"
+   "https://ptttaiwan.com/Taoyuan/1VOlj82n",
+   "https://www.youtube.com/watch?v=jyvJez8POmU"
   ],
-  "_merged_from": 2
+  "_merged_from": 3
+ },
+ {
+  "id": "danan-forest-park-bade",
+  "name": "大湳森林公園",
+  "kind": "景點",
+  "sub_type": "公園綠地",
+  "tags": [
+   "免費設施",
+   "桃園市八德區",
+   "公園綠地",
+   "來源部落格"
+  ],
+  "price": "免費",
+  "location": {
+   "city": "桃園市",
+   "district": "八德區",
+   "address": "桃園市八德區大湳森林公園（詳細地址待彙整）"
+  },
+  "hours": "待彙整（兒童玩具圖書館開放時間以公告為準）",
+  "phone": "",
+  "comment": "兒童玩具圖書館免費玩，八德之肺",
+  "image_url": "https://pimg.1px.tw/sunnytin914/1694457047-892995636-g.jpg",
+  "image_note": "og:image 取自來源部落格文章",
+  "source_url": "https://sunnytin914.pixnet.net/blog/posts/8233452974",
+  "sources": [
+   "pixnet",
+   "blog"
+  ],
+  "collected_at": "2026-12-04T02:26+08:00",
+  "published_at": "2025-04-16T11:00+08:00",
+  "extra": "2023年7月開幕，別稱八德之肺；園內兒童玩具圖書館免費入場玩玩具；旁有八塊厝民俗藝術村；假日有傳統市集；具保水防洪功能",
+  "first_seen_at": "2026-12-04T02:26+08:00",
+  "last_updated_at": "2026-12-04T02:26+08:00",
+  "source_list": [
+   "https://sunnytin914.pixnet.net/blog/posts/8233452974"
+  ],
+  "_merged_from": 1
  },
  {
   "id": "klook-window-china-ticket",
@@ -8207,6 +9703,42 @@
   "_merged_from": 1
  },
  {
+  "id": "lalashan-forest-recreation",
+  "name": "拉拉山國家森林遊樂區",
+  "kind": "景點",
+  "sub_type": "自然遊憩",
+  "tags": [
+   "公家設施",
+   "桃園市復興區",
+   "自然遊憩",
+   "來源官方"
+  ],
+  "price": "全票150元、半票75元、優待票10元（65歲以上、3-6歲）；小型車100元",
+  "location": {
+   "city": "桃園市",
+   "district": "復興區",
+   "address": "336 桃園市復興區華陵里13鄰巴崚205號"
+  },
+  "hours": "每日 06:00-17:00（僅除夕休園）",
+  "phone": "售票站:(03)3912142",
+  "comment": "千年檜木巨木群，北橫賞木避暑勝地",
+  "image_url": "https://www.forest.gov.tw/Attachments/ArticlePicture/10004401/Img/b893f059498143599d45e7e873749b4c.jpg",
+  "image_note": "農業部林業及自然保育署官網代表圖",
+  "source_url": "https://www.forest.gov.tw/0004401",
+  "sources": [
+   "official"
+  ],
+  "collected_at": "2026-12-04T02:35+08:00",
+  "published_at": "",
+  "extra": "",
+  "first_seen_at": "2026-12-04T02:35+08:00",
+  "last_updated_at": "2026-12-04T02:35+08:00",
+  "source_list": [
+   "https://www.forest.gov.tw/0004401"
+  ],
+  "_merged_from": 1
+ },
+ {
   "id": "xushen-tomato-farm",
   "name": "旭申農場（溫室番茄園）",
   "kind": "景點",
@@ -8234,7 +9766,7 @@
   ],
   "collected_at": "2026-12-03",
   "extra": "有停車場",
-  "published_at": "",
+  "published_at": "2026-03-21T09:32+08:00",
   "first_seen_at": "2026-12-03T00:00+08:00",
   "last_updated_at": "2026-12-03T00:00+08:00",
   "source_list": [
@@ -8289,13 +9821,13 @@
    "自然遊憩",
    "來源官方"
   ],
-  "price": "全票80元（電子票平假日均一）、半票50元、優待票10元（65歲以上、3-6歲）",
+  "price": "平日全票80元、假日全票100元、半票50元、優待票10元（65歲以上、3-6歲）",
   "location": {
    "city": "桃園市",
    "district": "復興區",
    "address": "桃園市復興區東眼山林道"
   },
-  "hours": "07:00-17:00（依季節調整）",
+  "hours": "非假日 08:00-17:00、例假日 07:00-17:00（除夕休園一日）",
   "phone": "03-3892026",
   "comment": "柳杉樹海雲霧步道，林業遺跡",
   "image_url": "",
@@ -8303,12 +9835,12 @@
   "sources": [
    "official"
   ],
-  "collected_at": "2026-12-03",
+  "collected_at": "2026-12-04T02:35+08:00",
   "extra": "購電子門票免停車費100元；未滿3歲、身心障礙者及陪伴1人、持志願服務榮譽卡志工免票；桃市復興區民半票",
   "published_at": "",
   "image_note": "",
   "first_seen_at": "2026-12-03T00:00+08:00",
-  "last_updated_at": "2026-12-03T00:00+08:00",
+  "last_updated_at": "2026-12-04T02:35+08:00",
   "source_list": [
    "https://dyf.forest.gov.tw/"
   ],
@@ -8382,7 +9914,7 @@
   ],
   "collected_at": "2026-12-03",
   "extra": "2021年啟用；池底迷宮兼防洪排水；無停車場僅路邊停車；周邊有永安漁港可串聯",
-  "published_at": "",
+  "published_at": "2023-11-07T21:22+08:00",
   "first_seen_at": "2026-12-03T00:00+08:00",
   "last_updated_at": "2026-12-03T00:00+08:00",
   "source_list": [
@@ -8492,7 +10024,7 @@
   ],
   "collected_at": "2026-12-03",
   "extra": "可搜尋「藍莓果果」FB看可預約時段",
-  "published_at": "",
+  "published_at": "2026-03-21T09:32+08:00",
   "first_seen_at": "2026-12-03T00:00+08:00",
   "last_updated_at": "2026-12-03T00:00+08:00",
   "source_list": [
@@ -8577,6 +10109,42 @@
   "_merged_from": 1
  },
  {
+  "id": "yangrong-leisure-farm",
+  "name": "陽榮休閒農場",
+  "kind": "景點",
+  "sub_type": "農場體驗",
+  "tags": [
+   "收費設施",
+   "桃園市大園區",
+   "農場體驗",
+   "來源Instagram"
+  ],
+  "price": "門票100元（全額折抵消費）",
+  "location": {
+   "city": "桃園市",
+   "district": "大園區",
+   "address": "桃園市大園區華興路二段2號"
+  },
+  "hours": "09:00-18:00（週六日營業）",
+  "phone": "",
+  "comment": "釣蝦摸蜆撿蛋，動物餵食百香冰",
+  "source_url": "https://www.instagram.com/reel/DNxLqEYYnOl/",
+  "extra": "釣魚釣蝦釣烏龜泥鰍、下水摸蜆可帶回家、撿雞蛋10顆100元；牧草免費拿取餵動物；熟食區、百香果冰沙；記得帶換洗衣褲",
+  "sources": [
+   "instagram"
+  ],
+  "collected_at": "2026-12-04T02:17+08:00",
+  "image_url": "https://image.thum.io/get/width/1200/noanimate/https://www.instagram.com/reel/DNxLqEYYnOl/",
+  "image_note": "thum.io 截圖代理（原為IG貼文頁截圖，帶IG登入彈窗遮罩）；IG原生熱連結易失效，故用代理圖",
+  "published_at": "2025-08-25T14:47+08:00",
+  "first_seen_at": "2026-12-04T02:17+08:00",
+  "last_updated_at": "2026-12-04T02:17+08:00",
+  "source_list": [
+   "https://www.instagram.com/reel/DNxLqEYYnOl/"
+  ],
+  "_merged_from": 1
+ },
+ {
   "id": "yang-rong-farm-dayuan",
   "name": "陽榮生態農場（陽榮休閒農場）",
   "kind": "景點",
@@ -8651,6 +10219,79 @@
   "_merged_from": 1
  },
  {
+  "id": "heqing-semisubmarine-penghu",
+  "name": "和慶半潛艇海洋牧場",
+  "kind": "景點",
+  "sub_type": "自然遊憩",
+  "tags": [
+   "收費設施",
+   "澎湖縣馬公市",
+   "自然遊憩",
+   "來源部落格"
+  ],
+  "price": "價格待彙整（含碳烤牡蠣、海鮮粥吃到飽）",
+  "location": {
+   "city": "澎湖縣",
+   "district": "馬公市",
+   "address": "澎湖縣馬公市南海遊客中心（和慶半潛艇報到处）"
+  },
+  "hours": "待彙整（半日遊行程，需預約）",
+  "phone": "",
+  "comment": "半潛艇賞珊瑚，釣花枝摸河豚超過癮",
+  "image_url": "https://pimg.1px.tw/blog/roxfungkimo/post/961518661787726174/961518771674298670.jpg",
+  "image_note": "og:image 取自來源部落格文章",
+  "source_url": "https://roxfungkimo.pixnet.net/blog/posts/961518661787726174",
+  "sources": [
+   "pixnet",
+   "blog"
+  ],
+  "collected_at": "2026-12-04T02:26+08:00",
+  "published_at": "2026-11-12T16:41+08:00",
+  "extra": "半潛艇船艙觀景窗看珊瑚礁；海上平台釣花枝、生態觸摸池摸河豚海星；碳烤牡蠣與海鮮粥無限享用；平台有安全護網",
+  "first_seen_at": "2026-12-04T02:26+08:00",
+  "last_updated_at": "2026-12-04T02:26+08:00",
+  "source_list": [
+   "https://roxfungkimo.pixnet.net/blog/posts/961518661787726174"
+  ],
+  "_merged_from": 1
+ },
+ {
+  "id": "zhiben-forest-recreation",
+  "name": "知本國家森林遊樂區",
+  "kind": "景點",
+  "sub_type": "自然遊憩",
+  "tags": [
+   "公家設施",
+   "臺東縣卑南鄉",
+   "自然遊憩",
+   "來源官方"
+  ],
+  "price": "平日全票80元、假日全票100元、半票50元、優待票10元（65歲以上、3-6歲）",
+  "location": {
+   "city": "臺東縣",
+   "district": "卑南鄉",
+   "address": "954 台東縣卑南鄉溫泉村龍泉路290號"
+  },
+  "hours": "07:30-17:00（7-8月延長至18:00）/除夕休園",
+  "phone": "(089)510961#10",
+  "comment": "百年白榕百草園，森林療癒親子夜觀",
+  "image_url": "https://www.forest.gov.tw/Attachments/ArticlePicture/10000188/Img/ff604e791c9e419d8d8a85074b0d6f98.jpg",
+  "image_note": "農業部林業及自然保育署官網代表圖",
+  "source_url": "https://www.forest.gov.tw/0000188",
+  "sources": [
+   "official"
+  ],
+  "collected_at": "2026-12-04T02:35+08:00",
+  "published_at": "",
+  "extra": "購票入園至16:30（夏季17:30）；山林製造概念店",
+  "first_seen_at": "2026-12-04T02:35+08:00",
+  "last_updated_at": "2026-12-04T02:35+08:00",
+  "source_list": [
+   "https://www.forest.gov.tw/0000188"
+  ],
+  "_merged_from": 1
+ },
+ {
   "id": "daben-traffic-park",
   "name": "大本交通主題公園",
   "kind": "景點",
@@ -8680,7 +10321,7 @@
   ],
   "collected_at": "2026-12-03",
   "extra": "2026年新開放；可自帶滑步車/腳踏車；周邊路邊停車方便",
-  "published_at": "",
+  "published_at": "2025-06-24T23:29+08:00",
   "first_seen_at": "2026-12-03T00:00+08:00",
   "last_updated_at": "2026-12-03T00:00+08:00",
   "source_list": [
@@ -8716,7 +10357,7 @@
   ],
   "collected_at": "2026-12-03",
   "extra": "IG網評「花蓮無料親子景點」；有監視員與戲水區，詳細設施待彙整",
-  "published_at": "",
+  "published_at": "2026-05-19T14:33+08:00",
   "first_seen_at": "2026-12-03T00:00+08:00",
   "last_updated_at": "2026-12-03T00:00+08:00",
   "source_list": [
@@ -8761,6 +10402,42 @@
   "_merged_from": 1
  },
  {
+  "id": "fuyuan-forest-recreation",
+  "name": "富源國家森林遊樂區",
+  "kind": "景點",
+  "sub_type": "自然遊憩",
+  "tags": [
+   "公家設施",
+   "花蓮縣瑞穗鄉",
+   "自然遊憩",
+   "來源官方"
+  ],
+  "price": "全票150元、優待票50元、免票（3歲以下）",
+  "location": {
+   "city": "花蓮縣",
+   "district": "瑞穗鄉",
+   "address": "971 花蓮縣瑞穗鄉富源村廣東路161號"
+  },
+  "hours": "08:00-17:00（住宿旅客不受限）",
+  "phone": "(03)8812377",
+  "comment": "蝴蝶谷賞蝶泡湯，環山步道清幽",
+  "image_url": "https://www.forest.gov.tw/Attachments/ArticlePicture/10000175/Img/251718222a4743a292254402887a539e.jpg",
+  "image_note": "農業部林業及自然保育署官網代表圖",
+  "source_url": "https://www.forest.gov.tw/0000175",
+  "sources": [
+   "official"
+  ],
+  "collected_at": "2026-12-04T02:35+08:00",
+  "published_at": "",
+  "extra": "3-8月賞蝶旺季；天成逸旅蝴蝶谷住宿:(03)8812379",
+  "first_seen_at": "2026-12-04T02:35+08:00",
+  "last_updated_at": "2026-12-04T02:35+08:00",
+  "source_list": [
+   "https://www.forest.gov.tw/0000175"
+  ],
+  "_merged_from": 1
+ },
+ {
   "id": "chongdeying-farm",
   "name": "崇德瑩農場",
   "kind": "景點",
@@ -8772,7 +10449,7 @@
    "來源Facebook",
    "來源官方"
   ],
-  "price": "價格待彙整",
+  "price": "門票約100-200元可抵園內消費（網路資訊不一致），正式票價待彙整",
   "location": {
    "city": "花蓮縣",
    "district": "秀林鄉",
@@ -8787,12 +10464,12 @@
    "facebook",
    "official"
   ],
-  "collected_at": "2026-12-03",
+  "collected_at": "2026-12-04T02:10+08:00",
   "extra": "動物展演許可證字號花蓮動展業字第115001號",
   "published_at": "",
   "phone": "",
   "first_seen_at": "2026-12-03T00:00+08:00",
-  "last_updated_at": "2026-12-03T00:00+08:00",
+  "last_updated_at": "2026-12-04T02:10+08:00",
   "source_list": [
    "https://www.facebook.com/p/%E5%B4%87%E5%BE%B7%E7%91%A9%E8%BE%B2%E5%A0%B4-100064671492697"
   ],
@@ -8837,40 +10514,119 @@
   "_merged_from": 1
  },
  {
-  "id": "far-eastern-ocean-park",
+  "id": "chinan-forest-recreation",
+  "name": "池南國家森林遊樂區",
+  "kind": "景點",
+  "sub_type": "自然遊憩",
+  "tags": [
+   "公家設施",
+   "花蓮縣壽豐鄉",
+   "自然遊憩",
+   "來源官方"
+  ],
+  "price": "假日全票50元、平日全票40元、半票25元、優待票10元（65歲以上、3-6歲）",
+  "location": {
+   "city": "花蓮縣",
+   "district": "壽豐鄉",
+   "address": "974 花蓮縣壽豐鄉池南村林園路65號"
+  },
+  "hours": "08:00-17:00（除夕休園）",
+  "phone": "(03)8641594#13",
+  "comment": "鯉魚潭畔林業鐵道史蹟，親子知性遊",
+  "image_url": "https://www.forest.gov.tw/Attachments/ArticlePicture/10000174/Img/a69f4095c7494e20a7805d08a6828960.jpg",
+  "image_note": "農業部林業及自然保育署官網代表圖",
+  "source_url": "https://www.forest.gov.tw/0000174",
+  "sources": [
+   "official"
+  ],
+  "collected_at": "2026-12-04T02:35+08:00",
+  "published_at": "",
+  "extra": "",
+  "first_seen_at": "2026-12-04T02:35+08:00",
+  "last_updated_at": "2026-12-04T02:35+08:00",
+  "source_list": [
+   "https://www.forest.gov.tw/0000174"
+  ],
+  "_merged_from": 1
+ },
+ {
+  "id": "hualien-family-slowtrip",
+  "name": "花蓮親子慢遊路線（防災教育館＋將軍府1936）",
+  "kind": "景點",
+  "sub_type": "人文史跡",
+  "tags": [
+   "免費設施",
+   "花蓮縣花蓮市",
+   "人文史跡",
+   "來源YouTube"
+  ],
+  "price": "免費（餐飲消費另計）",
+  "location": {
+   "city": "花蓮縣",
+   "district": "花蓮市",
+   "address": "花蓮縣花蓮市（花蓮防災教育館＋將軍府1936一帶）"
+  },
+  "hours": "待彙整",
+  "phone": "待彙整",
+  "comment": "防災館將軍府慢遊吃美食",
+  "image_url": "https://i.ytimg.com/vi/5nyXyMu38_4/hqdefault.jpg",
+  "image_note": "YouTube 影片縮圖（DUDU FAMILY生活誌）",
+  "source_url": "https://www.youtube.com/watch?v=5nyXyMu38_4",
+  "sources": [
+   "youtube"
+  ],
+  "collected_at": "2026-12-04T02:43+08:00",
+  "extra": "防災教育館室內有冷氣適合雨天；將軍府1936日式歷史建築；串聯花蓮人氣小吃｜影片發布 2026-08-16｜頻道：DUDU FAMILY生活誌",
+  "published_at": "2026-08-16T20:00+08:00",
+  "first_seen_at": "2026-12-04T02:43+08:00",
+  "last_updated_at": "2026-12-04T02:43+08:00",
+  "source_list": [
+   "https://www.youtube.com/watch?v=5nyXyMu38_4"
+  ],
+  "_merged_from": 1
+ },
+ {
+  "id": "farglory-ocean-park",
   "name": "遠雄海洋公園",
   "kind": "景點",
-  "sub_type": "動物園水族",
+  "sub_type": "遊樂園",
   "tags": [
    "收費設施",
    "花蓮縣新秀鄉",
    "動物園水族",
-   "來源YouTube"
+   "來源YouTube",
+   "花蓮縣壽豐鄉",
+   "遊樂園",
+   "來源Google",
+   "來源官方"
   ],
-  "price": "價格待彙整",
+  "price": "全票990元(19-65歲)、優待票890元(13-18歲/學生)、學童票690元、幼童及博愛票490元；周年慶全票買大送小(2026/11/1-12/31)",
   "location": {
    "city": "花蓮縣",
-   "district": "新秀鄉",
-   "address": "花蓮縣新秀鄉濱海路一段1號"
+   "district": "壽豐鄉",
+   "address": "花蓮縣壽豐鄉鹽寮村福德189號"
   },
-  "hours": "待彙整",
+  "hours": "09:30-17:00（最後入園為閉園前2小時，售票截止同）",
   "phone": "待彙整",
-  "comment": "不租車也能玩的海洋公園",
+  "comment": "海豚表演海底隧道，纜車俯瞰太平洋",
   "image_url": "https://i.ytimg.com/vi/9kSz7tLZP3Y/hqdefault.jpg",
-  "image_note": "YouTube 影片縮圖（御膳娘娘x開箱·料理·親子）",
-  "source_url": "https://www.youtube.com/watch?v=9kSz7tLZP3Y",
+  "source_url": "https://www.farglory-oceanpark.com.tw/zh-Hant/tickets",
   "sources": [
-   "youtube"
+   "youtube",
+   "google",
+   "official"
   ],
-  "collected_at": "2026-12-03",
-  "extra": "影片含悅來大飯店海景房自助餐方案｜影片發布 2026-11-14｜頻道：御膳娘娘x開箱·料理·親子",
+  "collected_at": "2026-12-04T02:10+08:00",
+  "extra": "園內停車場100元/台；設施與表演不定期維修，出發前查官網；可訂夜宿與露營車體驗；影片含悅來大飯店海景房自助餐方案｜影片發布 2026-11-14｜頻道：御膳娘娘x開箱·料理·親子",
   "published_at": "2026-11-14T20:00+08:00",
+  "image_note": "YouTube 影片縮圖（御膳娘娘x開箱·料理·親子）",
   "first_seen_at": "2026-12-03T00:00+08:00",
-  "last_updated_at": "2026-12-03T00:00+08:00",
+  "last_updated_at": "2026-12-04T02:10+08:00",
   "source_list": [
+   "https://www.farglory-oceanpark.com.tw/zh-Hant/tickets",
    "https://www.youtube.com/watch?v=9kSz7tLZP3Y"
   ],
-  "_merged_from": 1
+  "_merged_from": 2
  },
  {
   "id": "klook-farworld-ticket",
@@ -8884,7 +10640,7 @@
    "來源票務平台",
    "來源官方"
   ],
-  "price": "全票990元／兒童票690元／幼童票490元",
+  "price": "ibon電子全票899元（銷售至2026-12-30）／Klook全票990元／兒童票690元／幼童票490元",
   "location": {
    "city": "花蓮縣",
    "district": "壽豐鄉",
@@ -8899,12 +10655,12 @@
    "official",
    "platform"
   ],
-  "collected_at": "2026-12-03",
-  "extra": "3歲以下或100cm以下免費；KKday當天可訂；一日暢遊券另計980元",
+  "collected_at": "2026-12-04T02:25+08:00",
+  "extra": "3歲以下或100cm以下免費；KKday當天可訂；一日暢遊券另計980元；ibon另有美人魚嘉年華親子套票（全票＋孩童票＋飲）販售至12/31",
   "published_at": "2026-12-02T07:29+08:00",
   "image_note": "",
   "first_seen_at": "2026-12-03T00:00+08:00",
-  "last_updated_at": "2026-12-03T00:00+08:00",
+  "last_updated_at": "2026-12-04T02:25+08:00",
   "source_list": [
    "https://heywakeup.com.tw/amusement-park-discount"
   ],
@@ -9051,7 +10807,7 @@
   ],
   "collected_at": "2026-12-03",
   "extra": "苑裡高中旁附停車場；主打磨石子溜滑梯；順遊苑裡老街、藺草文化館",
-  "published_at": "",
+  "published_at": "2025-09-14T21:04+08:00",
   "first_seen_at": "2026-12-03T00:00+08:00",
   "last_updated_at": "2026-12-03T00:00+08:00",
   "source_list": [
@@ -9098,6 +10854,42 @@
   "_merged_from": 1
  },
  {
+  "id": "guanwu-forest-recreation",
+  "name": "觀霧國家森林遊樂區",
+  "kind": "景點",
+  "sub_type": "自然遊憩",
+  "tags": [
+   "公家設施",
+   "苗栗縣泰安鄉",
+   "自然遊憩",
+   "來源官方"
+  ],
+  "price": "免費（免收門票）",
+  "location": {
+   "city": "苗栗縣",
+   "district": "泰安鄉",
+   "address": "365 苗栗縣泰安鄉梅園村8鄰觀霧1-3號（跨新竹縣五峰鄉）"
+  },
+  "hours": "08:00-17:00（遊客中心週二休館；除夕休園）",
+  "phone": "觀霧分站:(037)272917",
+  "comment": "檜山巨木群步道，寬尾鳳蝶故鄉",
+  "image_url": "https://www.forest.gov.tw/Attachments/ArticlePicture/10000179/Img/ae91a62a09eb4164bc585eb10a4474d0.jpg",
+  "image_note": "農業部林業及自然保育署官網代表圖",
+  "source_url": "https://www.forest.gov.tw/0000179",
+  "sources": [
+   "official"
+  ],
+  "collected_at": "2026-12-04T02:35+08:00",
+  "published_at": "",
+  "extra": "跨新竹縣五峰鄉與苗栗縣泰安鄉；大鹿林道通往大霸尖山",
+  "first_seen_at": "2026-12-04T02:35+08:00",
+  "last_updated_at": "2026-12-04T02:35+08:00",
+  "source_list": [
+   "https://www.forest.gov.tw/0000179"
+  ],
+  "_merged_from": 1
+ },
+ {
   "id": "dcard-261175039-feiniu",
   "name": "飛牛牧場",
   "kind": "景點",
@@ -9109,35 +10901,40 @@
    "來源論壇",
    "苗栗縣三義鄉",
    "苗栗縣通霄鎮",
-   "來源YouTube"
+   "來源YouTube",
+   "來源Google",
+   "來源官方"
   ],
-  "price": "待彙整（網友稱門票比一般農場稍高）",
+  "price": "現場全票280元(國中以上)、學童票220元(國小)、幼童/敬老票160元、優惠票140元(身障及陪同)、團體票260元(40人以上)；未滿3歲免費；每票附乳品一瓶；停車50元/車",
   "location": {
    "city": "苗栗縣",
    "district": "三義鄉",
    "address": "苗栗縣通霄鎮新埔里新埔130號"
   },
-  "hours": "待彙整",
-  "phone": "",
-  "comment": "草皮大到離譜鴨遊行，門票偏高",
+  "hours": "每日08:00-19:00（官網；票券平台寫07:00起，早到建議電洽037-782999）",
+  "phone": "037-782999",
+  "comment": "餵小牛擠牛奶鴨遊行，草原放電天堂",
   "image_url": "https://i.ytimg.com/vi/Mvo4qhs7lWE/hqdefault.jpg",
   "image_note": "YouTube 影片縮圖（鷹式一家 Eaglish Family）",
   "source_url": "https://dcard.tw/@lovefafami/post/261175039",
   "sources": [
    "dcard",
    "forum",
-   "youtube"
+   "youtube",
+   "google",
+   "official"
   ],
-  "collected_at": "2026-12-03",
-  "extra": "網友共識：苗栗親子遊首選、設施維護好環境乾淨；鴨BB大遊行人氣最高；可結合露營住宿；有露營車住宿；適合親子自駕｜影片發布 2025-12-27｜頻道：鷹式一家 Eaglish Family",
+  "collected_at": "2026-12-04T02:10+08:00",
+  "extra": "網友共識：苗栗親子遊首選、設施維護好環境乾淨；鴨BB大遊行人氣最高；可結合露營住宿；園區消費全收現金；2026/8/15-12/31九層窩溪工程、自然步道暫封；動物互動定時定點免預約；有露營車住宿；適合親子自駕｜影片發布 2025-12-27｜頻道：鷹式一家 Eaglish Family",
   "published_at": "2025-12-27T18:00+08:00",
   "first_seen_at": "2026-12-03T00:00+08:00",
-  "last_updated_at": "2026-12-03T00:00+08:00",
+  "last_updated_at": "2026-12-04T02:10+08:00",
   "source_list": [
    "https://dcard.tw/@lovefafami/post/261175039",
+   "https://flyingcow.com.tw/information",
    "https://www.youtube.com/watch?v=Mvo4qhs7lWE"
   ],
-  "_merged_from": 2
+  "_merged_from": 3
  },
  {
   "id": "daqiu-island-matsu",
@@ -9204,7 +11001,7 @@
   ],
   "collected_at": "2026-12-03",
   "extra": "網友推：廁所新且乾淨、沖水設備好；停車場免費；沙滩可見反登陸軌條砦與戰車",
-  "published_at": "",
+  "published_at": "2020-11-11T06:32+08:00",
   "first_seen_at": "2026-12-03T00:00+08:00",
   "last_updated_at": "2026-12-03T00:00+08:00",
   "source_list": [
@@ -9224,7 +11021,7 @@
    "來源票務平台",
    "來源官方"
   ],
-  "price": "Klook優惠價550元／人（原價1199）",
+  "price": "Klook電子全日票510元／人（原價1199；KKday 550、現場促銷699）",
   "location": {
    "city": "雲林縣",
    "district": "大埤鄉",
@@ -9239,12 +11036,12 @@
    "official",
    "platform"
   ],
-  "collected_at": "2026-12-03",
-  "extra": "Klook顯示100K+人參加過，評分4.8；目的地頁另顯示539元起",
+  "collected_at": "2026-12-04T02:25+08:00",
+  "extra": "Klook顯示100K+人參加過，評分4.8；目的地頁另顯示539元起；2026-12查證：現場全日優惠699至12/27、午後499，線上Klook 510最低",
   "published_at": "",
   "image_note": "",
   "first_seen_at": "2026-12-03T00:00+08:00",
-  "last_updated_at": "2026-12-03T00:00+08:00",
+  "last_updated_at": "2026-12-04T02:25+08:00",
   "source_list": [
    "https://www.klook.com/zh-TW/activity/38373-janfusun-fancyworld-ticket/"
   ],
@@ -9515,7 +11312,7 @@
   "_merged_from": 1
  },
  {
-  "id": "jingyuan-farm-kaohsiung",
+  "id": "ptt-travel-1684733154-jingyuan-farm",
   "name": "淨園農場",
   "kind": "景點",
   "sub_type": "農場體驗",
@@ -9523,32 +11320,37 @@
    "收費設施",
    "高雄市",
    "農場體驗",
-   "來源YouTube"
+   "來源YouTube",
+   "高雄市小港區",
+   "來源論壇"
   ],
-  "price": "成人300元／兒童200元；汽車停車另計100元",
+  "price": "成人票300元/兒童票200元(2歲-140cm)/優惠票200元；平日成人折100兒童折50，假日不折抵",
   "location": {
    "city": "高雄市",
-   "district": "",
-   "address": "高雄市（詳細地址待彙整）"
+   "district": "小港區",
+   "address": "高雄市小港區明聖街135巷10弄12號"
   },
-  "hours": "待彙整",
-  "phone": "待彙整",
-  "comment": "餵水豚草泥馬巨大砂池玩瘋",
+  "hours": "每日 09:30-21:00",
+  "phone": "07-793-2223",
+  "comment": "看飛機餵水豚，門票漲但升級",
   "image_url": "https://i.ytimg.com/vi/EHE7WLV9Uog/hqdefault.jpg",
   "image_note": "YouTube 影片縮圖（錢錢雯雯的旅遊 chien chien）",
-  "source_url": "https://www.youtube.com/watch?v=EHE7WLV9Uog",
+  "source_url": "https://www.ptt.cc/bbs/travel/M.1684733154.A.C9F.html",
   "sources": [
-   "youtube"
+   "youtube",
+   "ptt",
+   "forum"
   ],
-  "collected_at": "2026-12-03",
-  "extra": "可靠飛機、有烤肉區；消費門檻稍高｜影片發布 2025-12-17｜頻道：錢錢雯雯的旅遊 chien chien",
-  "published_at": "2025-12-17T20:54+08:00",
+  "extra": "近距離看飛機+迷你動物園（水豚/梅花鹿/羊駝/黑鼻羊/白孔雀/河馬長臂猿）；門票含小火車一圈；水豚餵食另收100元；山羊具侵略性需看好幼童；大停車場夏季花旗木景；網友嘆門票漲多但設施進化2.0；可靠飛機、有烤肉區；消費門檻稍高｜影片發布 2025-12-17｜頻道：錢錢雯雯的旅遊 chien chien",
+  "published_at": "2023-05-22T13:25+08:00",
+  "collected_at": "2026-12-04T02:43+08:00",
   "first_seen_at": "2026-12-03T00:00+08:00",
-  "last_updated_at": "2026-12-03T00:00+08:00",
+  "last_updated_at": "2026-12-04T02:43+08:00",
   "source_list": [
+   "https://www.ptt.cc/bbs/travel/M.1684733154.A.C9F.html",
    "https://www.youtube.com/watch?v=EHE7WLV9Uog"
   ],
-  "_merged_from": 1
+  "_merged_from": 2
  },
  {
   "id": "kkday-ksstm-museum",
@@ -9654,7 +11456,7 @@
   ],
   "collected_at": "2026-12-03",
   "extra": "IG帳號@hwayifarms；網評「高雄親子農場給5顆星」，環境乾淨、小動物親人",
-  "published_at": "",
+  "published_at": "2025-10-20T21:42+08:00",
   "first_seen_at": "2026-12-03T00:00+08:00",
   "last_updated_at": "2026-12-03T00:00+08:00",
   "source_list": [
@@ -10038,6 +11840,116 @@
   "_merged_from": 1
  },
  {
+  "id": "woodeeful-forest-houli",
+  "name": "木育森林（台中麗寶店）",
+  "kind": "設施",
+  "sub_type": "室內遊樂場",
+  "tags": [
+   "收費設施",
+   "台中市后里區",
+   "室內遊樂場",
+   "來源YouTube"
+  ],
+  "price": "價格待彙整（入場體驗制）",
+  "location": {
+   "city": "台中市",
+   "district": "后里區",
+   "address": "台中市后里區月眉東路二段181號（麗寶OUTLET MALL二期D棟1樓）"
+  },
+  "hours": "11:00-21:00（最後入場19:00）",
+  "phone": "04-25585652",
+  "comment": "邊吹冷氣玩木製遊戲",
+  "image_url": "https://i.ytimg.com/vi/WcpB8W6ilfo/hqdefault.jpg",
+  "image_note": "YouTube 影片縮圖（﹝我是良美﹞）",
+  "source_url": "https://www.youtube.com/watch?v=WcpB8W6ilfo",
+  "sources": [
+   "youtube"
+  ],
+  "collected_at": "2026-12-04T02:43+08:00",
+  "extra": "以木為主題室內體驗空間，50餘種木製遊戲；大人小孩皆可玩｜影片發布 2026-02-19｜頻道：我是良美",
+  "published_at": "2026-02-19T14:16+08:00",
+  "first_seen_at": "2026-12-04T02:43+08:00",
+  "last_updated_at": "2026-12-04T02:43+08:00",
+  "source_list": [
+   "https://www.youtube.com/watch?v=WcpB8W6ilfo"
+  ],
+  "_merged_from": 1
+ },
+ {
+  "id": "yukids-island-taichung",
+  "name": "森嶼公園－遊戲愛樂園（大魯閣新時代店）",
+  "kind": "設施",
+  "sub_type": "室內遊樂場",
+  "tags": [
+   "收費設施",
+   "台中市東區",
+   "室內遊樂場",
+   "來源部落格"
+  ],
+  "price": "價格待彙整（套票／入會早鳥優惠最低54折）",
+  "location": {
+   "city": "台中市",
+   "district": "東區",
+   "address": "台中市大魯閣新時代購物中心6F"
+  },
+  "hours": "待彙整（依附商场營業時間）",
+  "phone": "",
+  "comment": "森系室內樂園，共生網氣球屋放電",
+  "image_url": "https://pimg.1px.tw/blog/fokaxl3284/post/861641041940958496/862359190248213782.png",
+  "image_note": "og:image 取自來源部落格文章",
+  "source_url": "https://fokaxl3284.pixnet.net/blog/posts/861641041940958496",
+  "sources": [
+   "pixnet",
+   "blog"
+  ],
+  "collected_at": "2026-12-04T02:26+08:00",
+  "published_at": "2026-02-10T00:22+08:00",
+  "extra": "原魔法公園改名改裝；島嶼共生網攀爬、氣球屋、氣墊溜滑梯彈跳床、木粒農場沙坑、仿真超市多國料理扮演、幼兒滑步車道；入園需穿襪、全面消毒；家長按摩椅；每日15:00魔法史萊姆泡泡秀",
+  "first_seen_at": "2026-12-04T02:26+08:00",
+  "last_updated_at": "2026-12-04T02:26+08:00",
+  "source_list": [
+   "https://fokaxl3284.pixnet.net/blog/posts/861641041940958496"
+  ],
+  "_merged_from": 1
+ },
+ {
+  "id": "qingshui-farmers-park-qingshui",
+  "name": "清水區農會休閒觀光園區",
+  "kind": "設施",
+  "sub_type": "科教場館",
+  "tags": [
+   "公家設施",
+   "台中市清水區",
+   "科教場館",
+   "來源部落格"
+  ],
+  "price": "免費",
+  "location": {
+   "city": "台中市",
+   "district": "清水區",
+   "address": "台中市清水區三順路2巷2號"
+  },
+  "hours": "08:00-17:00",
+  "phone": "04-26110688",
+  "comment": "舊穀倉變食農教育館，戲沙池玩水好",
+  "image_url": "https://pimg.1px.tw/blog/pk55168/post/947056967954532738/947058094603308030.jpg",
+  "image_note": "og:image 取自來源部落格文章",
+  "source_url": "https://pk55168.pixnet.net/blog/posts/947056967954532738",
+  "sources": [
+   "pixnet",
+   "blog"
+  ],
+  "collected_at": "2026-12-04T02:26+08:00",
+  "published_at": "2026-10-03T17:14+08:00",
+  "extra": "1994年舊穀倉改造，2025年8月開幕；花海車廂彩繪列車打卡；三楼黃金稻穗展示館沉浸式螢幕；水泵戲水區與兒童細沙池；一樓餐廳米糕套餐、農創驛站農特產",
+  "first_seen_at": "2026-12-04T02:26+08:00",
+  "last_updated_at": "2026-12-04T02:26+08:00",
+  "source_list": [
+   "https://pk55168.pixnet.net/blog/posts/947056967954532738"
+  ],
+  "_merged_from": 1
+ },
+ {
   "id": "wuri-indoor-playland-taichung",
   "name": "烏日親子館",
   "kind": "設施",
@@ -10223,6 +12135,42 @@
   "_merged_from": 1
  },
  {
+  "id": "yukids-morishima-taichung",
+  "name": "遊戲愛樂園 森嶼公園（台中新時代店）",
+  "kind": "設施",
+  "sub_type": "室內遊樂場",
+  "tags": [
+   "收費設施",
+   "台中市中區",
+   "室內遊樂場",
+   "來源Instagram"
+  ],
+  "price": "價格待彙整",
+  "location": {
+   "city": "台中市",
+   "district": "中區",
+   "address": "台中市東區（新時代購物中心8F；詳細樓層地址待彙整）"
+  },
+  "hours": "待彙整",
+  "phone": "",
+  "comment": "200坪森林主題，沙坑樹塔球池",
+  "source_url": "https://www.instagram.com/reel/DUJPocekwhh/",
+  "extra": "日本Yukids連鎖；超大沙坑農場體驗、3米高三層樹塔攀爬、球池瀑布、森嶼市集、蔬果超市、手作DIY區",
+  "sources": [
+   "instagram"
+  ],
+  "collected_at": "2026-12-04T02:17+08:00",
+  "image_url": "https://image.thum.io/get/width/1200/noanimate/https://www.instagram.com/reel/DUJPocekwhh/",
+  "image_note": "thum.io 截圖代理（原為IG貼文頁截圖，帶IG登入彈窗遮罩）；IG原生熱連結易失效，故用代理圖",
+  "published_at": "2026-01-31T02:12+08:00",
+  "first_seen_at": "2026-12-04T02:17+08:00",
+  "last_updated_at": "2026-12-04T02:17+08:00",
+  "source_list": [
+   "https://www.instagram.com/reel/DUJPocekwhh/"
+  ],
+  "_merged_from": 1
+ },
+ {
   "id": "leos-playland",
   "name": "Leo's Playland 樂幼屋",
   "kind": "設施",
@@ -10257,6 +12205,42 @@
   "last_updated_at": "2026-12-03T00:00+08:00",
   "source_list": [
    "https://www.facebook.com/leosplayland"
+  ],
+  "_merged_from": 1
+ },
+ {
+  "id": "lalaport-nangang",
+  "name": "Mitsui Shopping Park LaLaport 南港",
+  "kind": "設施",
+  "sub_type": "商場親子專區",
+  "tags": [
+   "免費設施",
+   "台北市南港區",
+   "商場親子專區",
+   "來源Facebook"
+  ],
+  "price": "免費入場（LEGO積木體驗區免費，消費另計）",
+  "location": {
+   "city": "台北市",
+   "district": "南港區",
+   "address": "經貿二路131號"
+  },
+  "hours": "週日至週四 11:00-21:30；週五、週六及國定假日 11:00-22:00",
+  "phone": "",
+  "comment": "免費樂高區親子商場的首選",
+  "image_url": "",
+  "image_note": "圖片待彙整",
+  "source_url": "https://www.facebook.com/p/LaLaport%E5%8D%97%E6%B8%AF-61572266827066/",
+  "sources": [
+   "facebook"
+  ],
+  "collected_at": "2026-12-04T02:10+08:00",
+  "published_at": "",
+  "extra": "5F玩具反斗城與母婴品牌聚落；粉專瘋傳免費LEGO積木體驗區；捷運南港展覽館站1號出口",
+  "first_seen_at": "2026-12-04T02:10+08:00",
+  "last_updated_at": "2026-12-04T02:10+08:00",
+  "source_list": [
+   "https://www.facebook.com/p/LaLaport%E5%8D%97%E6%B8%AF-61572266827066/"
   ],
   "_merged_from": 1
  },
@@ -10883,7 +12867,7 @@
   ],
   "collected_at": "2026-12-03",
   "extra": "網友回報歇業(2025)：一月開幕、4月14日突貼暫停營業公告，家長質疑先集資後倒店；業者稱無條件退費；新開幕親子樂園储值要保守",
-  "published_at": "",
+  "published_at": "2025-04-16T22:36+08:00",
   "first_seen_at": "2026-12-03T00:00+08:00",
   "last_updated_at": "2026-12-03T00:00+08:00",
   "source_list": [
@@ -11004,6 +12988,80 @@
   "last_updated_at": "2026-12-03T00:00+08:00",
   "source_list": [
    "https://ruby5065.pixnet.net/blog/posts/843668363634706224"
+  ],
+  "_merged_from": 1
+ },
+ {
+  "id": "ibon-haoxiangtu-ocean-island",
+  "name": "好想兔海洋探險島入園門票",
+  "kind": "設施",
+  "sub_type": "室內遊樂場",
+  "tags": [
+   "收費設施",
+   "嘉義縣太保市",
+   "室內遊樂場",
+   "來源票務平台",
+   "來源官方"
+  ],
+  "price": "ibon家長票170元（票價範圍170～340元依票種）",
+  "location": {
+   "city": "嘉義縣",
+   "district": "太保市",
+   "address": "嘉義縣太保市故宮大道809號（故宮南院對面）"
+  },
+  "hours": "待彙整（活動期2026-03-30至2026-12-31）",
+  "phone": "(05)362-2678",
+  "comment": "原創IP兔主題，室內不限時",
+  "image_url": "",
+  "source_url": "https://tour.ibon.com.tw/event/69c4dfa7fd202232b803ba36",
+  "sources": [
+   "official",
+   "platform"
+  ],
+  "collected_at": "2026-12-04T02:25+08:00",
+  "extra": "ibon優惠至2026-12-31；可加購高鐵嘉義站聯票；Klook同有通路票",
+  "published_at": "",
+  "image_note": "",
+  "first_seen_at": "2026-12-04T02:25+08:00",
+  "last_updated_at": "2026-12-04T02:25+08:00",
+  "source_list": [
+   "https://tour.ibon.com.tw/event/69c4dfa7fd202232b803ba36"
+  ],
+  "_merged_from": 1
+ },
+ {
+  "id": "keelung-jodu-indoor-playground",
+  "name": "基隆七堵室內兒童樂園",
+  "kind": "設施",
+  "sub_type": "兒童遊樂區",
+  "tags": [
+   "免費設施",
+   "基隆市七堵區",
+   "兒童遊樂區",
+   "來源YouTube"
+  ],
+  "price": "免費（須線上預約）",
+  "location": {
+   "city": "基隆市",
+   "district": "七堵區",
+   "address": "基隆市七堵區（詳細地址待彙整）"
+  },
+  "hours": "待彙整（出發前線上預約）",
+  "phone": "待彙整",
+  "comment": "火車主題免費室內放電點",
+  "image_url": "https://i.ytimg.com/vi/XD2zDB6T0kI/hqdefault.jpg",
+  "image_note": "YouTube 影片縮圖（泰妃家族）",
+  "source_url": "https://www.youtube.com/watch?v=XD2zDB6T0kI",
+  "sources": [
+   "youtube"
+  ],
+  "collected_at": "2026-12-04T02:43+08:00",
+  "extra": "各行政區多座免費室內兒童樂園；七堵館火車主題，大小童分區；需穿襪子入場｜影片發布 2026-02-20｜頻道：泰妃家族",
+  "published_at": "2026-02-21T07:30+08:00",
+  "first_seen_at": "2026-12-04T02:43+08:00",
+  "last_updated_at": "2026-12-04T02:43+08:00",
+  "source_list": [
+   "https://www.youtube.com/watch?v=XD2zDB6T0kI"
   ],
   "_merged_from": 1
  },
@@ -11156,6 +13214,42 @@
   "_merged_from": 1
  },
  {
+  "id": "enjoy-in-joy-xinzhuang",
+  "name": "享樂園 ENJOY in JOY（宏匯廣場店）",
+  "kind": "設施",
+  "sub_type": "室內遊樂場",
+  "tags": [
+   "收費設施",
+   "新北市新莊區",
+   "室內遊樂場",
+   "來源Instagram"
+  ],
+  "price": "價格待彙整",
+  "location": {
+   "city": "新北市",
+   "district": "新莊區",
+   "address": "新北市新莊區宏匯廣場內"
+  },
+  "hours": "待彙整",
+  "phone": "",
+  "comment": "擬牧場擠牛奶，球池嘉年華畅玩",
+  "source_url": "https://www.instagram.com/reel/DZMQZmJMVRX/",
+  "extra": "150坪木質調空間；擬牧場體驗、互動球池、旋轉木馬、Switch區、家家酒超市；不分齡暢玩不限時；玩完可在宏匯廣場用餐",
+  "sources": [
+   "instagram"
+  ],
+  "collected_at": "2026-12-04T02:17+08:00",
+  "image_url": "https://image.thum.io/get/width/1200/noanimate/https://www.instagram.com/reel/DZMQZmJMVRX/",
+  "image_note": "thum.io 截圖代理（原為IG貼文頁截圖，帶IG登入彈窗遮罩）；IG原生熱連結易失效，故用代理圖",
+  "published_at": "2026-06-05T12:53+08:00",
+  "first_seen_at": "2026-12-04T02:17+08:00",
+  "last_updated_at": "2026-12-04T02:17+08:00",
+  "source_list": [
+   "https://www.instagram.com/reel/DZMQZmJMVRX/"
+  ],
+  "_merged_from": 1
+ },
+ {
   "id": "princess-lego-hall-tucheng",
   "name": "公主樂糕殿（樂高主題親子餐廳）",
   "kind": "設施",
@@ -11265,6 +13359,44 @@
   "_merged_from": 1
  },
  {
+  "id": "ibon-high5-architecture-park",
+  "name": "建築樂園 HIGH5 中和環球旗艦店門票",
+  "kind": "設施",
+  "sub_type": "室內遊樂場",
+  "tags": [
+   "收費設施",
+   "新北市中和區",
+   "室內遊樂場",
+   "來源票務平台",
+   "來源官方"
+  ],
+  "price": "1大1小親子體驗票600元（2026/4/1起；票價範圍299～720元）",
+  "location": {
+   "city": "新北市",
+   "district": "中和區",
+   "address": "新北市中和區中山路三段122號3F（中和環球）"
+  },
+  "hours": "每日 11:00-21:00",
+  "phone": "(02)2228-7840",
+  "comment": "STEAM美學樂園，親子互動放電",
+  "image_url": "",
+  "source_url": "https://tour.ibon.com.tw/event/63aa5e9157bbe142a4ce05cd",
+  "sources": [
+   "official",
+   "platform"
+  ],
+  "collected_at": "2026-12-04T02:25+08:00",
+  "extra": "ibon購票送布丁；入場限時2小時；票券有效至2026-12-30；12歲以下需家長陪同",
+  "published_at": "",
+  "image_note": "",
+  "first_seen_at": "2026-12-04T02:25+08:00",
+  "last_updated_at": "2026-12-04T02:25+08:00",
+  "source_list": [
+   "https://tour.ibon.com.tw/event/63aa5e9157bbe142a4ce05cd"
+  ],
+  "_merged_from": 1
+ },
+ {
   "id": "build-dream-kids-high5",
   "name": "建築樂園 中和環球HIGH5館",
   "kind": "設施",
@@ -11303,6 +13435,42 @@
   "_merged_from": 1
  },
  {
+  "id": "huajing-plan-zhonghe",
+  "name": "建築樂園 花境計畫（HIGH5館）",
+  "kind": "設施",
+  "sub_type": "室內遊樂場",
+  "tags": [
+   "收費設施",
+   "新北市中和區",
+   "室內遊樂場",
+   "來源Instagram"
+  ],
+  "price": "價格待彙整",
+  "location": {
+   "city": "新北市",
+   "district": "中和區",
+   "address": "新北市中和區環球購物中心3F 建築樂園HIGH5館"
+  },
+  "hours": "待彙整",
+  "phone": "",
+  "comment": "台灣山林花境靈感，13主題區",
+  "source_url": "https://www.instagram.com/reel/DScn-znE5VU/",
+  "extra": "2025/12/19開幕；13主題遊戲區、5座溜滑梯；空氣球流塔、球池森林、玉米沙沙園、擠牛奶體驗、忍者區、蹦床、花花市集",
+  "sources": [
+   "instagram"
+  ],
+  "collected_at": "2026-12-04T02:17+08:00",
+  "image_url": "https://image.thum.io/get/width/1200/noanimate/https://www.instagram.com/reel/DScn-znE5VU/",
+  "image_note": "thum.io 截圖代理（原為IG貼文頁截圖，帶IG登入彈窗遮罩）；IG原生熱連結易失效，故用代理圖",
+  "published_at": "2025-12-19T21:47+08:00",
+  "first_seen_at": "2026-12-04T02:17+08:00",
+  "last_updated_at": "2026-12-04T02:17+08:00",
+  "source_list": [
+   "https://www.instagram.com/reel/DScn-znE5VU/"
+  ],
+  "_merged_from": 1
+ },
+ {
   "id": "yangguang-park-children-area",
   "name": "新北市陽光運動公園兒童游具區",
   "kind": "設施",
@@ -11335,6 +13503,43 @@
   "last_updated_at": "2026-12-03T00:00+08:00",
   "source_list": [
    "https://www.google.com/maps/search/?api=1&query=%E9%99%BD%E5%85%89%E9%81%8B%E5%8B%95%E5%85%AC%E5%9C%92%E5%85%92%E7%AB%A5%E6%B8%B8%E5%85%B7%E5%8D%80"
+  ],
+  "_merged_from": 1
+ },
+ {
+  "id": "ptt-babymother-1784687558-lemi-park",
+  "name": "樂米樂園（室內遊樂場連鎖）",
+  "kind": "設施",
+  "sub_type": "室內遊樂場",
+  "tags": [
+   "收費設施",
+   "新北市新店區",
+   "室內遊樂場",
+   "來源論壇"
+  ],
+  "price": "會員卡暑期方案6800元（單次票價待彙整）",
+  "location": {
+   "city": "新北市",
+   "district": "新店區",
+   "address": "新店裕隆城店、樹林店等（多分館，位於商場樓層）"
+  },
+  "hours": "依各館商場時段",
+  "phone": "",
+  "comment": "不限時划算，假日人多沒位",
+  "image_url": "",
+  "image_note": "",
+  "source_url": "https://www.ptt.cc/bbs/BabyMother/M.1784687558.A.513.html",
+  "sources": [
+   "ptt",
+   "forum"
+  ],
+  "extra": "網友比較：空間台中店>樹林店>新店裕隆城店；不限時、火車軌道區車車迷愛；週日16:00魔術表演；避雷：跨館要另付開通費店員未告知、會員卡只能現金/轉帳、場內飲食區少且不能用會員金折抵、裕隆城跳跳床抽號常到500多號每10分鐘13組",
+  "published_at": "2026-07-22T10:32+08:00",
+  "collected_at": "2026-12-04T02:43+08:00",
+  "first_seen_at": "2026-12-04T02:43+08:00",
+  "last_updated_at": "2026-12-04T02:43+08:00",
+  "source_list": [
+   "https://www.ptt.cc/bbs/BabyMother/M.1784687558.A.513.html"
   ],
   "_merged_from": 1
  },
@@ -11562,6 +13767,46 @@
   "_merged_from": 1
  },
  {
+  "id": "xpark-zhongli",
+  "name": "Xpark 水生公園（桃園青埔）",
+  "kind": "設施",
+  "sub_type": "動物園水族",
+  "tags": [
+   "收費設施",
+   "桃園市中壢區",
+   "動物園水族",
+   "來源YouTube",
+   "來源部落格"
+  ],
+  "price": "大人600元／學生430元／博愛票270元（12歲以下及65歲以上），未滿4歲免費",
+  "location": {
+   "city": "桃園市",
+   "district": "中壢區",
+   "address": "桃園市中壢區春德路105號"
+  },
+  "hours": "平日 10:00-18:00；假日 10:00-20:00（整點一場次，入館不限時）",
+  "phone": "",
+  "comment": "四層樓大水槽銀鱗鯧風暴，企鵝咖啡",
+  "image_url": "https://pimg.1px.tw/lovefree365/1597071677-2315966987-g.jpg",
+  "image_note": "og:image 取自來源部落格文章",
+  "source_url": "https://lovefree365.pixnet.net/blog/posts/11404981347",
+  "sources": [
+   "youtube",
+   "pixnet",
+   "blog"
+  ],
+  "collected_at": "2026-12-04T02:26+08:00",
+  "published_at": "2026-02-21T01:29+08:00",
+  "extra": "13展區：福爾摩沙大水槽、癒見水母、企鵝奇遇、虛實互動彩繪魚；1F Xcafe企鵝隧道咖啡廳；驗票口在2樓，可借娃娃車、有哺乳室；館內冷氣強建議帶外套；可購成人票2張贈幼童入館；機場捷運A18步行約8分鐘；館內有Xcafe｜影片發布 2026-02-20｜頻道：糖老大",
+  "first_seen_at": "2026-12-03T00:00+08:00",
+  "last_updated_at": "2026-12-04T02:26+08:00",
+  "source_list": [
+   "https://lovefree365.pixnet.net/blog/posts/11404981347",
+   "https://www.youtube.com/watch?v=Dm7wj7WyZiA"
+  ],
+  "_merged_from": 1
+ },
+ {
   "id": "tontonie-playland",
   "name": "卡通尼樂園",
   "kind": "設施",
@@ -11596,6 +13841,44 @@
   "last_updated_at": "2026-12-03T00:00+08:00",
   "source_list": [
    "https://www.facebook.com/p/%E5%8D%A1%E9%80%9A%E5%B0%BC%E6%A8%82%E5%9C%92-100063580011404"
+  ],
+  "_merged_from": 1
+ },
+ {
+  "id": "ibon-chienhu-dream-park",
+  "name": "巧虎夢想樂園入場券",
+  "kind": "設施",
+  "sub_type": "室內遊樂場",
+  "tags": [
+   "收費設施",
+   "桃園市中壢區",
+   "室內遊樂場",
+   "來源票務平台",
+   "來源官方"
+  ],
+  "price": "ibon價200元起～1099元（依票種）",
+  "location": {
+   "city": "桃園市",
+   "district": "中壢區",
+   "address": "桃園市中壢區春德路103號置地廣場內1樓"
+  },
+  "hours": "週一至週五 11:30-18:00；週六至週日 10:00-18:30",
+  "phone": "(03)273-7220",
+  "comment": "巧虎主題五大區，幼兒放電去處",
+  "image_url": "",
+  "source_url": "https://tour.ibon.com.tw/event/64754a442305574d24f9e9da",
+  "sources": [
+   "official",
+   "platform"
+  ],
+  "collected_at": "2026-12-04T02:25+08:00",
+  "extra": "ibon銷售至2026-12-31；可加購高鐵桃園站聯票",
+  "published_at": "",
+  "image_note": "",
+  "first_seen_at": "2026-12-04T02:25+08:00",
+  "last_updated_at": "2026-12-04T02:25+08:00",
+  "source_list": [
+   "https://tour.ibon.com.tw/event/64754a442305574d24f9e9da"
   ],
   "_merged_from": 1
  },
@@ -11818,6 +14101,42 @@
   "last_updated_at": "2026-12-03T00:00+08:00",
   "source_list": [
    "https://www.facebook.com/bean.theatre.tw/"
+  ],
+  "_merged_from": 1
+ },
+ {
+  "id": "kaohsiung-family-playpark",
+  "name": "高雄親子遊樂園區",
+  "kind": "設施",
+  "sub_type": "室內遊樂場",
+  "tags": [
+   "免費設施",
+   "高雄市鳳山區",
+   "室內遊樂場",
+   "來源YouTube"
+  ],
+  "price": "免費（30項遊樂設施免費玩）",
+  "location": {
+   "city": "高雄市",
+   "district": "鳳山區",
+   "address": "高雄市鳳山區武慶二路221號（舊高雄機廠）"
+  },
+  "hours": "週三至週日（寒暑假週二至週日）；詳細時段待彙整",
+  "phone": "待彙整",
+  "comment": "舊機廠30項設施免費玩",
+  "image_url": "https://i.ytimg.com/vi/Ht6jY_iWVhQ/hqdefault.jpg",
+  "image_note": "YouTube 影片縮圖（澱粉小姐kakaya）",
+  "source_url": "https://www.youtube.com/watch?v=Ht6jY_iWVhQ",
+  "sources": [
+   "youtube"
+  ],
+  "collected_at": "2026-12-04T02:43+08:00",
+  "extra": "全台最大半室內親子遊樂園，1.5公頃30種設施；輕軌凱旋武昌站步行11分鐘｜影片發布 2026-08-06｜頻道：澱粉小姐kakaya",
+  "published_at": "2026-08-06T20:00+08:00",
+  "first_seen_at": "2026-12-04T02:43+08:00",
+  "last_updated_at": "2026-12-04T02:43+08:00",
+  "source_list": [
+   "https://www.youtube.com/watch?v=Ht6jY_iWVhQ"
   ],
   "_merged_from": 1
  },
