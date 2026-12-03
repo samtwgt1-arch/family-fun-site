@@ -31,6 +31,7 @@
     city: '',
     type: '',
     date: '',        // 蒐集日期（YYYY-MM-DD）
+    pub: '',         // 發佈時間區段（recent:天數 / year:YYYY / unknown）
     tags: new Set()  // tag cloud 點選（跨組 AND、同組 OR）
   };
 
@@ -94,6 +95,19 @@
       var d = String(s.collected_at || s.first_seen_at || '');
       if (d.indexOf(state.date) !== 0) return false;
     }
+    // 發佈時間區段篩選（published_at；無發佈時間者只在 unknown 區段出現）
+    if (state.pub) {
+      var p = String(s.published_at || '');
+      if (state.pub === 'unknown') { if (p) return false; }
+      else if (state.pub.indexOf('year:') === 0) { if (p.slice(0, 4) !== state.pub.slice(5)) return false; }
+      else if (state.pub.indexOf('recent:') === 0) {
+        if (!p) return false;
+        var days = parseInt(state.pub.slice(7), 10);
+        var cut = Date.now() - days * 86400000;
+        var pt = Date.parse(p);
+        if (!(pt >= cut)) return false;
+      }
+    }
     // 多重關鍵字（名稱／地點／評論，空格分隔，AND）
     if (state.q.trim()) {
       var blob = (s.name + ' ' + (s.location.city || '') + (s.location.district || '') + ' ' +
@@ -155,6 +169,7 @@
     if (state.city) n++;
     if (state.type) n++;
     if (state.date) n++;
+    if (state.pub) n++;
     if (state.q.trim()) n++;
     document.getElementById('foldCount').textContent = n ? '（' + n + '）' : '';
     // tag 雲高亮
@@ -200,6 +215,26 @@
     Object.keys(dates).sort().reverse().forEach(function (d) {
       var o = document.createElement('option'); o.value = d; o.textContent = d + '（' + dates[d] + '）'; selD.appendChild(o);
     });
+    // 發佈時間區段下拉（近N天＋逐年＋未標註；依資料實際分佈生成）
+    var pubY = {}, pubN = { '90': 0, '180': 0, '365': 0 }, pubUnknown = 0;
+    var now = Date.now();
+    DATA.forEach(function (s) {
+      var p = String(s.published_at || '');
+      if (!p) { pubUnknown++; return; }
+      pubY[p.slice(0, 4)] = (pubY[p.slice(0, 4)] || 0) + 1;
+      var pt = Date.parse(p);
+      if (pt >= now - 90 * 86400000) pubN['90']++;
+      if (pt >= now - 180 * 86400000) pubN['180']++;
+      if (pt >= now - 365 * 86400000) pubN['365']++;
+    });
+    var selP = document.getElementById('selPub');
+    [['90', '近 3 個月'], ['180', '近半年'], ['365', '近一年']].forEach(function (r) {
+      if (pubN[r[0]]) { var o = document.createElement('option'); o.value = 'recent:' + r[0]; o.textContent = r[1] + '（' + pubN[r[0]] + '）'; selP.appendChild(o); }
+    });
+    Object.keys(pubY).sort().reverse().forEach(function (y) {
+      var o = document.createElement('option'); o.value = 'year:' + y; o.textContent = y + ' 年（' + pubY[y] + '）'; selP.appendChild(o);
+    });
+    if (pubUnknown) { var ou = document.createElement('option'); ou.value = 'unknown'; ou.textContent = '未標註（' + pubUnknown + '）'; selP.appendChild(ou); }
 
     var tc = document.getElementById('tagCloud');
     var order = Object.keys(cloud).filter(function (t) { return tagGroup(t) !== 'city' && cloud[t] >= 2; })
@@ -227,11 +262,12 @@
     selCity.addEventListener('change', function () { state.city = this.value; syncDrop('city'); render(); });
     selT.addEventListener('change', function () { state.type = this.value; syncDrop('type'); render(); });
     selD.addEventListener('change', function () { state.date = this.value; render(); });
+    selP.addEventListener('change', function () { state.pub = this.value; render(); });
 
     document.getElementById('q').addEventListener('input', function () { state.q = this.value; render(); });
     document.getElementById('resetBtn').addEventListener('click', function () {
-      state.q = ''; state.charge = ''; state.city = ''; state.type = ''; state.date = ''; state.tags.clear();
-      document.getElementById('q').value = ''; selC.value = ''; selCity.value = ''; selT.value = ''; selD.value = '';
+      state.q = ''; state.charge = ''; state.city = ''; state.type = ''; state.date = ''; state.pub = ''; state.tags.clear();
+      document.getElementById('q').value = ''; selC.value = ''; selCity.value = ''; selT.value = ''; selD.value = ''; selP.value = '';
       render();
     });
   }
