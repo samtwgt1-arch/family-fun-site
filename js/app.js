@@ -10,6 +10,15 @@
   var SRC_RE = /^來源(Google|Facebook|Instagram|部落格|論壇|官方|YouTube|票務平台)$/;
   var CITY_PREFIX = [];  // 由資料 location.city 推得，避免正則誤判
 
+  // 區域分組（新竹以北＝北台灣；宜蘭照地理習慣歸東台灣）
+  var REGION_SETS = {
+    north: ['台北市', '新北市', '基隆市', '桃園市', '新竹市', '新竹縣'],
+    central: ['苗栗縣', '台中市', '彰化縣', '南投縣', '雲林縣'],
+    south: ['嘉義市', '嘉義縣', '台南市', '高雄市', '屏東縣'],
+    east: ['宜蘭縣', '花蓮縣', '台東縣'],
+    island: ['金門縣', '連江縣', '澎湖縣']
+  };
+
   function isCityTag(t) {
     if (t === '台灣') return true;
     for (var i = 0; i < CITY_PREFIX.length; i++) {
@@ -29,6 +38,7 @@
     q: '',
     charge: '',      // dropdown（同組 OR 於 tag 選取之上再收窄）
     city: '',
+    region: '',      // 區域（north/central/south/east/island）
     type: '',
     date: '',        // 蒐集日期（YYYY-MM-DD）
     pub: '',         // 發佈時間區段（recent:天數 / year:YYYY / unknown）
@@ -89,6 +99,11 @@
         }
         if (!hit) return false;
       }
+    }
+    // 區域篩選（北部含新竹；宜蘭歸東）
+    if (state.region) {
+      var set = REGION_SETS[state.region] || [];
+      if (set.indexOf(s.location.city) < 0) return false;
     }
     // 蒐集日期篩選（collected_at 日期前綴）
     if (state.date) {
@@ -167,6 +182,7 @@
     var n = state.tags.size;
     if (state.charge) n++;
     if (state.city) n++;
+    if (state.region) n++;
     if (state.type) n++;
     if (state.date) n++;
     if (state.pub) n++;
@@ -203,6 +219,17 @@
     charges.forEach(function (t) { var o = document.createElement('option'); o.value = t; o.textContent = t; selC.appendChild(o); });
     var selCity = document.getElementById('selCity');
     Object.keys(cities).sort().forEach(function (t) { var o = document.createElement('option'); o.value = t; o.textContent = t + '（' + cities[t] + '）'; selCity.appendChild(o); });
+    // 區域下拉補筆數（依資料實際分佈）
+    var selR = document.getElementById('selRegion');
+    var regN = {};
+    DATA.forEach(function (s) {
+      Object.keys(REGION_SETS).forEach(function (r) {
+        if (REGION_SETS[r].indexOf(s.location.city) >= 0) regN[r] = (regN[r] || 0) + 1;
+      });
+    });
+    Array.prototype.forEach.call(selR.options, function (o) {
+      if (o.value && regN[o.value]) o.textContent = o.text + '（' + regN[o.value] + '）';
+    });
     var selT = document.getElementById('selType');
     types.sort().forEach(function (t) { var o = document.createElement('option'); o.value = t; o.textContent = t; selT.appendChild(o); });
     // 蒐集日期下拉（由資料 collected_at 推得，附筆數）
@@ -259,15 +286,16 @@
     });
 
     selC.addEventListener('change', function () { state.charge = this.value; syncDrop('charge'); render(); });
-    selCity.addEventListener('change', function () { state.city = this.value; syncDrop('city'); render(); });
+    selR.addEventListener('change', function () { state.region = this.value; state.city = ''; selCity.value = ''; render(); });
+    selCity.addEventListener('change', function () { state.city = this.value; if (this.value && state.region && REGION_SETS[state.region].indexOf(this.value) < 0) { state.region = ''; selR.value = ''; } syncDrop('city'); render(); });
     selT.addEventListener('change', function () { state.type = this.value; syncDrop('type'); render(); });
     selD.addEventListener('change', function () { state.date = this.value; render(); });
     selP.addEventListener('change', function () { state.pub = this.value; render(); });
 
     document.getElementById('q').addEventListener('input', function () { state.q = this.value; render(); });
     document.getElementById('resetBtn').addEventListener('click', function () {
-      state.q = ''; state.charge = ''; state.city = ''; state.type = ''; state.date = ''; state.pub = ''; state.tags.clear();
-      document.getElementById('q').value = ''; selC.value = ''; selCity.value = ''; selT.value = ''; selD.value = ''; selP.value = '';
+      state.q = ''; state.charge = ''; state.city = ''; state.region = ''; state.type = ''; state.date = ''; state.pub = ''; state.tags.clear();
+      document.getElementById('q').value = ''; selC.value = ''; selCity.value = ''; selR.value = ''; selT.value = ''; selD.value = ''; selP.value = '';
       render();
     });
   }
