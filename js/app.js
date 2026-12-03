@@ -148,6 +148,14 @@
     document.getElementById('grid').innerHTML = list.map(renderCard).join('');
     document.getElementById('count').textContent = list.length;
     document.getElementById('empty').hidden = list.length > 0;
+    // 收合钮上的作用中篩選數
+    var n = state.tags.size;
+    if (state.charge) n++;
+    if (state.city) n++;
+    if (state.type) n++;
+    if (state.date) n++;
+    if (state.q.trim()) n++;
+    document.getElementById('foldCount').textContent = n ? '（' + n + '）' : '';
     // tag 雲高亮
     var chips = document.querySelectorAll('#tagCloud .tag');
     for (var i = 0; i < chips.length; i++) {
@@ -241,6 +249,24 @@
     document.getElementById('total').textContent = META.total || DATA.length;
   }
 
+  /* ---------- 篩選面板收合 ---------- */
+  function initFold() {
+    var btn = document.getElementById('foldBtn');
+    var body = document.getElementById('filterBody');
+    function setFold(collapsed) {
+      body.classList.toggle('collapsed', collapsed);
+      btn.setAttribute('aria-expanded', collapsed ? 'false' : 'true');
+      try { localStorage.setItem('ffFold', collapsed ? '1' : '0'); } catch (e) {}
+    }
+    btn.addEventListener('click', function () {
+      setFold(!body.classList.contains('collapsed'));
+    });
+    // 記憶偏好；無偏好時手機預設收起、桌面展開
+    var saved = null;
+    try { saved = localStorage.getItem('ffFold'); } catch (e) {}
+    setFold(saved !== null ? saved === '1' : window.innerWidth <= 640);
+  }
+
   /* ---------- 啟動 ---------- */
   Promise.all([fetchJSON('data/spots.json'), fetchJSON('data/meta.json')])
     .then(function (res) {
@@ -253,6 +279,7 @@
         return m;
       }, {}));
       initControls();
+      initFold();
       renderMeta();
       render();
     })

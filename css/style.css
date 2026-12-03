@@ -10,8 +10,13 @@ body{margin:0;font-family:"PingFang TC","Microsoft JhengHei","Noto Sans TC",sans
 .topbar h1{margin:0;font-size:24px}
 .stats{margin-top:6px;font-size:13px;opacity:.92}
 .controls{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin:16px 0;position:sticky;top:0;z-index:9;box-shadow:0 2px 10px rgba(0,0,0,.05)}
-.search-row{display:flex;gap:8px}
-.search-row input{flex:1;min-width:0;padding:10px 14px;border:1px solid var(--line);border-radius:10px;font-size:15px;text-overflow:ellipsis}
+.search-row,.panel-head{display:flex;gap:8px;align-items:center}
+.panel-head input[type=search]{flex:1;min-width:0;padding:10px 14px;border:1px solid var(--line);border-radius:10px;font-size:15px;text-overflow:ellipsis}
+.btn.fold{background:#fff;color:var(--sub);border:1px solid var(--line);white-space:nowrap;display:flex;align-items:center;gap:6px}
+.btn.fold .chev{transition:transform .2s;font-size:12px}
+.btn.fold[aria-expanded="false"] .chev{transform:rotate(-90deg)}
+#foldCount{font-size:12px;color:var(--brand)}
+#filterBody.collapsed{display:none}
 .btn{padding:9px 16px;border:none;border-radius:10px;background:var(--brand);color:#fff;font-size:14px;cursor:pointer}
 .btn.ghost{background:#fff;color:var(--brand);border:1px solid var(--brand)}
 .select-row{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;margin-top:10px}

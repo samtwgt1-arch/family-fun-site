@@ -16,10 +16,14 @@
 
 <main class="wrap">
   <section class="controls" aria-label="搜尋與篩選">
-    <div class="search-row">
+    <div class="panel-head">
       <input type="search" id="q" placeholder="🔍 關鍵字搜尋（空格分隔）" autocomplete="off">
       <button id="resetBtn" class="btn ghost" type="button">重設</button>
+      <button id="foldBtn" class="btn fold" type="button" aria-expanded="true" aria-controls="filterBody">
+        篩選 <b id="foldCount"></b><span class="chev">▾</span>
+      </button>
     </div>
+    <div id="filterBody">
     <div class="select-row">
       <label>收費類別
         <select id="selCharge"><option value="">全部</option></select>
@@ -36,6 +40,7 @@
       <span class="count-line">符合：<b id="count">0</b> 筆／共 <span id="total">0</span> 筆</span>
     </div>
     <div class="tagcloud" id="tagCloud" aria-label="標籤雲"></div>
+    </div>
   </section>
 
   <section id="grid" class="grid" aria-live="polite"></section>
