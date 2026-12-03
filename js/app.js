@@ -137,6 +137,7 @@
       '<div class="meta">📍 ' + esc(s.location.address || (s.location.city + (s.location.district || ''))) + '</div>' +
       '<div class="meta">🕒 ' + hours + '</div>' +
       (s.collected_at ? '<div class="meta">🗓 蒐集於 ' + esc(String(s.collected_at).replace('T', ' ').slice(0, 16)) + '</div>' : '') +
+      (s.published_at ? '<div class="meta">📤 來源發佈於 ' + esc(String(s.published_at).replace('T', ' ').slice(0, 16)) + '</div>' : '') +
       '<div class="price">💰 ' + price + '</div>' +
       (s.comment ? '<div class="cmt">💬 ' + esc(s.comment) + '</div>' : '') +
       '<a class="srcbtn" href="' + esc(s.source_url) + '" target="_blank" rel="noopener">查看來源 ↗</a>' +
