@@ -30,6 +30,7 @@
     charge: '',      // dropdown（同組 OR 於 tag 選取之上再收窄）
     city: '',
     type: '',
+    date: '',        // 蒐集日期（YYYY-MM-DD）
     tags: new Set()  // tag cloud 點選（跨組 AND、同組 OR）
   };
 
@@ -88,6 +89,11 @@
         if (!hit) return false;
       }
     }
+    // 蒐集日期篩選（collected_at 日期前綴）
+    if (state.date) {
+      var d = String(s.collected_at || s.first_seen_at || '');
+      if (d.indexOf(state.date) !== 0) return false;
+    }
     // 多重關鍵字（名稱／地點／評論，空格分隔，AND）
     if (state.q.trim()) {
       var blob = (s.name + ' ' + (s.location.city || '') + (s.location.district || '') + ' ' +
@@ -130,6 +136,7 @@
       '<div class="tags">' + tags + '</div>' +
       '<div class="meta">📍 ' + esc(s.location.address || (s.location.city + (s.location.district || ''))) + '</div>' +
       '<div class="meta">🕒 ' + hours + '</div>' +
+      (s.collected_at ? '<div class="meta">🗓 蒐集於 ' + esc(String(s.collected_at).replace('T', ' ').slice(0, 16)) + '</div>' : '') +
       '<div class="price">💰 ' + price + '</div>' +
       (s.comment ? '<div class="cmt">💬 ' + esc(s.comment) + '</div>' : '') +
       '<a class="srcbtn" href="' + esc(s.source_url) + '" target="_blank" rel="noopener">查看來源 ↗</a>' +
@@ -174,6 +181,16 @@
     Object.keys(cities).sort().forEach(function (t) { var o = document.createElement('option'); o.value = t; o.textContent = t + '（' + cities[t] + '）'; selCity.appendChild(o); });
     var selT = document.getElementById('selType');
     types.sort().forEach(function (t) { var o = document.createElement('option'); o.value = t; o.textContent = t; selT.appendChild(o); });
+    // 蒐集日期下拉（由資料 collected_at 推得，附筆數）
+    var dates = {};
+    DATA.forEach(function (s) {
+      var d = String(s.collected_at || s.first_seen_at || '').slice(0, 10);
+      if (d) dates[d] = (dates[d] || 0) + 1;
+    });
+    var selD = document.getElementById('selDate');
+    Object.keys(dates).sort().reverse().forEach(function (d) {
+      var o = document.createElement('option'); o.value = d; o.textContent = d + '（' + dates[d] + '）'; selD.appendChild(o);
+    });
 
     var tc = document.getElementById('tagCloud');
     var order = Object.keys(cloud).filter(function (t) { return tagGroup(t) !== 'city' && cloud[t] >= 2; })
@@ -200,11 +217,12 @@
     selC.addEventListener('change', function () { state.charge = this.value; syncDrop('charge'); render(); });
     selCity.addEventListener('change', function () { state.city = this.value; syncDrop('city'); render(); });
     selT.addEventListener('change', function () { state.type = this.value; syncDrop('type'); render(); });
+    selD.addEventListener('change', function () { state.date = this.value; render(); });
 
     document.getElementById('q').addEventListener('input', function () { state.q = this.value; render(); });
     document.getElementById('resetBtn').addEventListener('click', function () {
-      state.q = ''; state.charge = ''; state.city = ''; state.type = ''; state.tags.clear();
-      document.getElementById('q').value = ''; selC.value = ''; selCity.value = ''; selT.value = '';
+      state.q = ''; state.charge = ''; state.city = ''; state.type = ''; state.date = ''; state.tags.clear();
+      document.getElementById('q').value = ''; selC.value = ''; selCity.value = ''; selT.value = ''; selD.value = '';
       render();
     });
   }
