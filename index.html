@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>親子彙整網站</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <h1>🧸 親子彙整網站</h1>
+    <div class="stats" id="stats">載入中…</div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="controls" aria-label="搜尋與篩選">
+    <div class="search-row">
+      <input type="search" id="q" placeholder="🔍 多重關鍵字搜尋（名稱／地點／評論，空格分隔）" autocomplete="off">
+      <button id="resetBtn" class="btn ghost" type="button">重設</button>
+    </div>
+    <div class="select-row">
+      <label>收費類別
+        <select id="selCharge"><option value="">全部</option></select>
+      </label>
+      <label>縣市區域
+        <select id="selCity"><option value="">全部</option></select>
+      </label>
+      <label>類型
+        <select id="selType"><option value="">全部</option></select>
+      </label>
+      <span class="count-line">符合：<b id="count">0</b> 筆／共 <span id="total">0</span> 筆</span>
+    </div>
+    <div class="tagcloud" id="tagCloud" aria-label="標籤雲"></div>
+  </section>
+
+  <section id="grid" class="grid" aria-live="polite"></section>
+  <p id="empty" class="empty" hidden>沒有符合條件的資料，請調整篩選。</p>
+</main>
+
+<footer class="foot wrap">
+  <span>資料來源：Google／Facebook／Instagram／部落格／論壇／官方／YouTube／票務平台｜僅供參考，出發前請以官方公告為準</span>
+</footer>
+
+<script src="js/app.js"></script>
+</body>
+</html>
